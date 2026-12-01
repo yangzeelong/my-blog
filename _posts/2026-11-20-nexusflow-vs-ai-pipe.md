@@ -3,7 +3,8 @@ layout: post
 title: "两个 C++ DAG 框架的同形对比：NexusFlow vs ai-pipe"
 date: 2026-11-20 20:00:00 +0800
 description: "在统一机器、拓扑和测量口径下，对比两个 C++ DAG 流水线框架的吞吐、延迟、内存与工程取舍。"
-categories: [engineering]
+categories: [projects]
+series: "NexusFlow"
 tags: [C++, DAG, 性能测试, NexusFlow, ai-pipe]
 ---
 
