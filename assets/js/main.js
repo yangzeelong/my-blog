@@ -70,4 +70,44 @@
     }
   }
 
+
+  // Add a compact language header and copy action to published code blocks.
+  document.querySelectorAll('.article-content .highlight').forEach((block) => {
+    if (block.querySelector('.code-toolbar')) return;
+    const pre = block.querySelector('pre');
+    if (!pre) return;
+    const wrapper = block.closest('.highlighter-rouge') || block;
+    const languageClass = Array.from(wrapper.classList).concat(Array.from(block.classList))
+      .find((name) => name.startsWith('language-'));
+    const language = languageClass
+      ? languageClass.replace('language-', '').toUpperCase()
+      : 'CODE';
+    const toolbar = document.createElement('div');
+    toolbar.className = 'code-toolbar';
+    const label = document.createElement('span');
+    label.className = 'code-language';
+    label.textContent = language;
+    const copy = document.createElement('button');
+    copy.className = 'code-copy';
+    copy.type = 'button';
+    copy.textContent = '复制代码';
+    copy.addEventListener('click', async () => {
+      const code = pre.innerText;
+      try {
+        await navigator.clipboard.writeText(code);
+        copy.textContent = '已复制';
+      } catch (_) {
+        const range = document.createRange();
+        range.selectNodeContents(pre);
+        const selection = window.getSelection();
+        selection.removeAllRanges();
+        selection.addRange(range);
+        copy.textContent = '请手动复制';
+      }
+      window.setTimeout(() => { copy.textContent = '复制代码'; }, 1600);
+    });
+    toolbar.append(label, copy);
+    wrapper.insertBefore(toolbar, block);
+  });
+
 })();
