@@ -1,0 +1,14 @@
+---
+layout: default
+title: 专题
+permalink: /topics/
+---
+<section class="page-intro"><p class="eyebrow">EXPLORE THE KNOWLEDGE MAP</p><h1>专题</h1><p>把零散的文章，慢慢整理成自己的知识地图。</p></section>
+<div class="topic-grid topic-grid-page">
+{% for topic in site.data.topics %}
+<a class="topic-card topic-{{ topic.slug }}" href="{{ topic.url | relative_url }}">
+<span class="topic-number">{{ forloop.index | prepend: '0' }}</span><span class="topic-card-title">{{ topic.title }}</span><span class="topic-card-en">{{ topic.name }}</span><span class="topic-card-description">{{ topic.description }}</span><span class="topic-card-count">{{ site.categories[topic.category] | size }} 篇文章 <span aria-hidden="true">↗</span></span>
+</a>
+{% endfor %}
+</div>
+<p class="topic-note">专题是内容的主线，标签用于描述文章里的具体技术点。一篇文章可以有多个标签，但建议只归入一个主要专题。</p>
