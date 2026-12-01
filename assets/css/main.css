@@ -103,7 +103,7 @@ a:hover { color: var(--accent); }
 .pet-card, .quote-card { min-width: 0; display: flex; align-items: center; border: 1px solid var(--line); border-radius: 13px; background: var(--paper); box-shadow: var(--shadow); }
 .pet-card { gap: 12px; padding: 14px 17px 12px 8px; }
 .pet-button { flex: 0 0 132px; position: relative; display: grid; place-items: center; border: 0; padding: 0; background: transparent; cursor: pointer; }
-.pet-button img { display: block; width: 126px; height: auto; image-rendering: pixelated; transition: transform .2s ease; }
+.pet-button img { display: block; width: 138px; height: auto; image-rendering: auto; transition: transform .2s ease; }
 .pet-button:hover img { transform: translateY(-4px); }
 .pet-hint { position: absolute; bottom: 0; left: 50%; transform: translateX(-50%); color: var(--muted); font-size: 10px; white-space: nowrap; opacity: 0; transition: opacity .2s; }
 .pet-button:hover .pet-hint, .pet-button:focus-visible .pet-hint { opacity: 1; }
