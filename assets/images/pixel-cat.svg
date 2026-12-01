@@ -1,1 +1,49 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 150" role="img" aria-labelledby="t"><title id="t">Pixel cat companion</title><style>.tail{transform-origin:145px 103px;animation:swish 2.2s ease-in-out infinite}.eyes{animation:blink 4.5s infinite}@keyframes swish{0%,100%{transform:rotate(0)}50%{transform:rotate(-13deg)}}@keyframes blink{0%,45%,49%,100%{transform:scaleY(1)}47%{transform:scaleY(.12)}}</style><g shape-rendering="crispEdges"><path class="tail" d="M132 105h14v-14h14V77h14v14h-14v14h-14v14h-14z" fill="#b9784f"/><path d="M40 55V27h14v14h14V27h14v28" fill="#b9784f"/><path d="M40 55h56v14h14v42H96v14H40v-14H26V69h14z" fill="#d99a68"/><path d="M54 69h14v14H54zm42 0h14v14H96z" fill="#f4d9b8"/><g class="eyes" fill="#493d3a"><rect x="48" y="75" width="8" height="10"/><rect x="88" y="75" width="8" height="10"/></g><path d="M68 91h8v7h-8z" fill="#875536"/><path d="M61 100h8v5h-8m15 0h8v-5h-8" fill="none" stroke="#875536" stroke-width="3"/><path d="M40 111h56v14H40z" fill="#b9784f"/><path d="M47 125h14v14H47zm42 0h14v14H89z" fill="#75503e"/><path d="M20 94h14m-14 8h14m78-8h14m-14 8h14" stroke="#a66f49" stroke-width="3"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 190" role="img" aria-labelledby="title desc">
+  <title id="title">A cozy little cat</title>
+  <desc id="desc">A round, warm ginger-and-cream cat sitting with a curled tail and a tiny green neckerchief.</desc>
+  <defs>
+    <linearGradient id="fur" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f3c99e"/><stop offset="1" stop-color="#d9915f"/></linearGradient>
+    <linearGradient id="cream" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff4df"/><stop offset="1" stop-color="#f4dfc3"/></linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="180%"><feGaussianBlur stdDeviation="5"/></filter>
+  </defs>
+  <ellipse cx="120" cy="169" rx="62" ry="8" fill="#7e624b" opacity=".13" filter="url(#shadow)"/>
+  <!-- curled tail -->
+  <path d="M164 137c26 8 44-5 43-24-1-12-10-19-20-17-8 2-11 10-7 16 3 4 9 4 12 1" fill="none" stroke="#c98150" stroke-width="17" stroke-linecap="round"/>
+  <path d="M164 137c26 8 44-5 43-24" fill="none" stroke="#e5ad7d" stroke-width="5" stroke-linecap="round" opacity=".7"/>
+  <!-- ears behind head -->
+  <path d="M65 74 59 25c-1-8 8-12 14-7l35 30M132 48l31-30c6-6 16-2 15 7l-5 52" fill="url(#fur)" stroke="#bd784c" stroke-width="3" stroke-linejoin="round"/>
+  <path d="m70 54-3-22 25 22m54-6 19-19-3 29" fill="#d98783" opacity=".82"/>
+  <!-- body -->
+  <ellipse cx="119" cy="128" rx="53" ry="43" fill="url(#fur)" stroke="#bd784c" stroke-width="3"/>
+  <ellipse cx="119" cy="137" rx="32" ry="27" fill="url(#cream)"/>
+  <!-- head -->
+  <path d="M57 83c0-32 26-55 63-55s63 23 63 55v27c0 34-28 56-63 56s-63-22-63-56z" fill="url(#fur)" stroke="#bd784c" stroke-width="3"/>
+  <!-- forehead markings -->
+  <path d="M111 36c-7 8-9 16-8 24m17-26c-2 9-1 16 3 23m10-19c5 7 7 13 6 20" fill="none" stroke="#bd784c" stroke-width="5" stroke-linecap="round" opacity=".8"/>
+  <!-- muzzle -->
+  <ellipse cx="96" cy="112" rx="20" ry="15" fill="#f8e8d3"/>
+  <ellipse cx="143" cy="112" rx="20" ry="15" fill="#f8e8d3"/>
+  <!-- eyes -->
+  <path d="M79 91c5-7 14-8 20-2" fill="none" stroke="#684735" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M139 89c6-6 15-5 20 2" fill="none" stroke="#684735" stroke-width="3.5" stroke-linecap="round"/>
+  <ellipse cx="91" cy="99" rx="4.5" ry="6.5" fill="#49352e"/>
+  <ellipse cx="148" cy="99" rx="4.5" ry="6.5" fill="#49352e"/>
+  <circle cx="92.5" cy="96.5" r="1.6" fill="#fff"/>
+  <circle cx="149.5" cy="96.5" r="1.6" fill="#fff"/>
+  <!-- nose and smile -->
+  <path d="M115 112q5-5 10 0-5 7-10 0" fill="#bd7774"/>
+  <path d="M120 118v5m0 0q-8 8-15 0m15 0q8 8 15 0" fill="none" stroke="#79513f" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- blush -->
+  <ellipse cx="72" cy="112" rx="10" ry="5" fill="#e9a19a" opacity=".55"/>
+  <ellipse cx="168" cy="112" rx="10" ry="5" fill="#e9a19a" opacity=".55"/>
+  <!-- whiskers -->
+  <path d="m69 119-23-4m24 10-22 4m123-10 23-4m-23 10 22 4" stroke="#9b6b50" stroke-width="1.8" stroke-linecap="round" opacity=".8"/>
+  <!-- little scarf -->
+  <path d="M91 151q28 13 56 0l-7 16q-22 10-43 0z" fill="#9caf83" stroke="#758a67" stroke-width="2"/>
+  <path d="m137 161 15 5-12 12-7-3z" fill="#829873" stroke="#758a67" stroke-width="2" stroke-linejoin="round"/>
+  <!-- paws -->
+  <ellipse cx="91" cy="159" rx="17" ry="10" fill="#f4dfc3"/>
+  <ellipse cx="145" cy="159" rx="17" ry="10" fill="#f4dfc3"/>
+  <path d="M88 156v5m7-5v5m46-5v5m7-5v5" stroke="#c58e69" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M33 62q-8-9-16 0m8-14v-9m164 24q8-9 16 0m-8-14v-9" fill="none" stroke="#d4a16f" stroke-width="2.5" stroke-linecap="round" opacity=".8"/>
+</svg>
