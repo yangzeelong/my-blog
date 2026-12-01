@@ -1,0 +1,16 @@
+title: "Yang's Notes"
+description: "记录工程、技术与日常思考。"
+url: "https://yangzeelong.github.io"
+baseurl: "/my-blog"
+lang: zh-CN
+timezone: Asia/Shanghai
+markdown: kramdown
+highlighter: rouge
+permalink: /:categories/:year/:month/:day/:title/
+plugins:
+  - jekyll-feed
+  - jekyll-sitemap
+  - jekyll-seo-tag
+exclude: [Gemfile, Gemfile.lock, README.md, vendor, node_modules]
+sass:
+  style: compressed
