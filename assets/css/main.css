@@ -142,13 +142,17 @@ a:hover { color: var(--accent); }
   .series-post time { flex-basis: 72px; }
 }
 
-/* Daily reality check — quote only */
-.daily-corner.daily-quote-only{display:block;padding:28px 0 8px}
-.daily-quote-only .quote-card{display:block;min-width:0;padding:20px 24px;border:1px solid var(--line);border-radius:13px;background:var(--paper);box-shadow:var(--shadow)}
-.daily-quote-only .quote-card .eyebrow{margin-bottom:6px;font-size:9px;letter-spacing:1.2px}
-.daily-quote-only .quote-card blockquote{margin:8px 0 5px;padding:0;border:0;background:none;font-size:18px;font-weight:600;line-height:1.65;color:var(--text)}
-.daily-quote-only .quote-translation{margin:0;color:var(--muted);font-size:12px;line-height:1.7}
-.daily-quote-only .quote-bottom{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:12px;padding-top:9px;border-top:1px solid var(--line);color:var(--muted);font:10px 'DM Mono',monospace}
+/* Compact daily reality check */
+.daily-corner.daily-quote-only{display:block;max-width:900px;margin:0 auto;padding:26px 0 4px}
+.daily-quote-only .quote-card{display:grid;grid-template-columns:88px minmax(0,1fr);align-items:center;gap:22px;min-width:0;padding:18px 24px;border:1px solid var(--line);border-radius:13px;background:var(--paper);box-shadow:var(--shadow)}
+.daily-quote-only .quote-illustration{display:block;width:88px;height:88px;object-fit:contain}
+.daily-quote-only .quote-content{min-width:0}
+.daily-quote-only .quote-heading{display:flex;align-items:center;gap:9px;margin-bottom:5px}
+.daily-quote-only .quote-heading .eyebrow{margin:0;font-size:9px;letter-spacing:1.2px}
+.daily-quote-only .quote-heading-cn{color:var(--muted);font-size:10px}
+.daily-quote-only .quote-card blockquote{margin:5px 0 3px;padding:0;border:0;background:none;font-size:17px;font-weight:600;line-height:1.5;color:var(--text)}
+.daily-quote-only .quote-translation{margin:0;color:var(--muted);font-size:11px;line-height:1.55}
+.daily-quote-only .quote-bottom{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:8px;padding-top:7px;border-top:1px solid var(--line);color:var(--muted);font:10px 'DM Mono',monospace}
 .daily-quote-only .quote-next{border:0;padding:3px 0 3px 8px;background:transparent;color:var(--accent);font:inherit;cursor:pointer}
 .daily-quote-only .quote-next:hover{color:var(--accent-hover)}
-@media(max-width:700px){.daily-corner.daily-quote-only{padding-top:20px}.daily-quote-only .quote-card{padding:16px}.daily-quote-only .quote-card blockquote{font-size:16px}}
+@media(max-width:700px){.daily-corner.daily-quote-only{padding-top:20px}.daily-quote-only .quote-card{grid-template-columns:58px minmax(0,1fr);gap:13px;padding:14px}.daily-quote-only .quote-illustration{width:58px;height:58px}.daily-quote-only .quote-card blockquote{font-size:15px}.daily-quote-only .quote-translation{font-size:10px}.daily-quote-only .quote-heading{gap:6px}}
