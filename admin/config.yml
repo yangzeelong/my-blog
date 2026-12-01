@@ -1,10 +1,7 @@
 backend:
-  name: github
-  repo: yangzeelong/my-blog
+  name: turbo-github
+  turbo_site_id: 08f655e4-ec42-48f3-968b-4cb3b87eb44b
   branch: main
-  # Replace this with the URL of the deployed Cloudflare OAuth Worker.
-  base_url: https://YOUR-CLOUDFLARE-WORKER.workers.dev
-  auth_endpoint: /auth
   # Publish draft PRs as a single commit on main.
   squash_merges: true
 
