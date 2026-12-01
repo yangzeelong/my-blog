@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 460" role="img" aria-labelledby="title desc">
+<title id="title">A cozy little coding corner</title>
+<desc id="desc">A warm, softly illustrated desk with a laptop, coffee, leafy plants and a relaxed ginger-and-cream cat.</desc>
+<defs>
+ <linearGradient id="wall" x2="0" y2="1"><stop stop-color="#f6eee2"/><stop offset="1" stop-color="#eee2d1"/></linearGradient>
+ <linearGradient id="wood" x2="0" y2="1"><stop stop-color="#d8ad83"/><stop offset="1" stop-color="#b9825d"/></linearGradient>
+ <linearGradient id="screen" x2="1" y2="1"><stop stop-color="#3b4548"/><stop offset="1" stop-color="#222c31"/></linearGradient>
+ <linearGradient id="fur" x2=".8" y2="1"><stop stop-color="#f4c995"/><stop offset="1" stop-color="#d9905e"/></linearGradient>
+ <filter id="soft"><feGaussianBlur stdDeviation="12"/></filter>
+</defs>
+<rect x="18" y="16" width="684" height="428" rx="24" fill="url(#wall)"/>
+<circle cx="580" cy="112" r="82" fill="#e7d5bd" opacity=".55"/>
+<path d="M42 335H678V410H42z" fill="#e8d7c2" opacity=".5"/>
+<ellipse cx="364" cy="393" rx="260" ry="18" fill="#79583f" opacity=".12" filter="url(#soft)"/>
+<!-- window and plant -->
+<rect x="68" y="62" width="145" height="142" rx="10" fill="#fff9ef" stroke="#d8c4a9" stroke-width="5"/>
+<path d="M140 65v136M71 133h139" stroke="#d8c4a9" stroke-width="4"/>
+<path d="M95 177q-26-34 0-58 25 22 0 58m21-2q-8-48 25-66 17 39-25 66m28 2q12-40 49-42 0 39-49 42" fill="#91a17c"/>
+<path d="M99 177h68l-8 36h-52z" fill="#c58c68"/>
+<!-- wall notes -->
+<rect x="500" y="54" width="126" height="92" rx="8" fill="#fffaf1" stroke="#e2d3c0" stroke-width="2" transform="rotate(3 500 54)"/>
+<path d="M522 83h78M522 101h61M522 119h48" stroke="#c6a889" stroke-width="4" stroke-linecap="round"/>
+<path d="M610 70q13-18 25 0" fill="none" stroke="#a66f49" stroke-width="3" stroke-linecap="round"/>
+<!-- desk -->
+<rect x="58" y="306" width="604" height="22" rx="8" fill="url(#wood)"/>
+<path d="M86 328v83m548-83v83" stroke="#96684d" stroke-width="13" stroke-linecap="round"/>
+<path d="M84 341h552" stroke="#e9c49f" stroke-width="3" opacity=".7"/>
+<!-- laptop -->
+<rect x="266" y="135" width="210" height="143" rx="12" fill="#6d6259"/>
+<rect x="276" y="145" width="190" height="120" rx="5" fill="url(#screen)"/>
+<circle cx="371" cy="140" r="2.5" fill="#d8c6b1"/>
+<path d="M253 279h236l18 16q2 5-8 5H243q-9 0-7-5z" fill="#b5a494"/>
+<path d="M327 286h89" stroke="#85776c" stroke-width="3" stroke-linecap="round"/>
+<!-- code on screen -->
+<g stroke-linecap="round" stroke-width="5">
+ <path d="M297 174h44m-44 17h73m-73 17h34m-34 17h82" stroke="#dca77a"/>
+ <path d="M352 174h65m-43 17h36m-60 17h72" stroke="#9db18c"/>
+ <path d="M297 242h49m24 0h39" stroke="#e7d9c6"/>
+</g>
+<!-- coffee -->
+<rect x="520" y="277" width="55" height="37" rx="8" fill="#f8f0e5" stroke="#c9ad91" stroke-width="3"/>
+<path d="M575 285q24-4 17 17-5 12-18 7" fill="none" stroke="#c9ad91" stroke-width="5"/>
+<ellipse cx="548" cy="279" rx="25" ry="6" fill="#8b5b43"/>
+<path d="M538 267q-8-10 1-18m12 18q-7-10 2-19" stroke="#fffaf1" stroke-width="3" fill="none" stroke-linecap="round" opacity=".8"/>
+<!-- books -->
+<rect x="113" y="282" width="90" height="15" rx="3" fill="#8f9c7c"/>
+<rect x="122" y="267" width="82" height="15" rx="3" fill="#d7a477"/>
+<rect x="130" y="252" width="68" height="15" rx="3" fill="#f4e6d2"/>
+<!-- cat curled up on desk -->
+<ellipse cx="388" cy="322" rx="102" ry="15" fill="#78583f" opacity=".12"/>
+<path d="M449 297q63 7 64-31 0-25-22-25-19 0-19 18 0 12 12 13" fill="none" stroke="#d78d59" stroke-width="22" stroke-linecap="round"/>
+<path d="M303 298q-2-52 50-62 44-10 88 12 37 19 31 52-7 30-73 30h-49q-43 0-47-32" fill="url(#fur)" stroke="#c17c4e" stroke-width="3"/>
+<ellipse cx="389" cy="301" rx="47" ry="24" fill="#fff0db"/>
+<path d="M315 250l-4-43q-1-12 10-7l34 29m73 3 28-33q10-10 13 4l-2 43" fill="#e9b47e" stroke="#c17c4e" stroke-width="3" stroke-linejoin="round"/>
+<path d="m322 225-2-14 22 19m101 1 17-20-2 26" fill="#d98c85"/>
+<path d="M343 258q8-9 18 0m52 0q10-9 18 0" fill="none" stroke="#6b4b39" stroke-width="4" stroke-linecap="round"/>
+<path d="M368 278q8-7 16 0-8 9-16 0" fill="#bd7774"/>
+<path d="M376 285q-10 9-19 0m19 0q10 9 19 0" fill="none" stroke="#76503d" stroke-width="2.5" stroke-linecap="round"/>
+<ellipse cx="343" cy="281" rx="10" ry="5" fill="#e9a09a" opacity=".65"/><ellipse cx="410" cy="281" rx="10" ry="5" fill="#e9a09a" opacity=".65"/>
+<path d="M333 286l-25-5m25 12-22 5m101-12 25-5m-25 12 22 5" stroke="#a87858" stroke-width="2" stroke-linecap="round"/>
+<!-- scarf -->
+<path d="M350 310q28 12 54 0l-6 15q-22 9-42 0z" fill="#8d9e79"/>
+<path d="m395 317 16 7-13 13-8-4z" fill="#788b68"/>
+<!-- little sparkles -->
+<path d="M235 105v17m-8-8h16m265 126v14m-7-7h14" stroke="#c28b62" stroke-width="3" stroke-linecap="round"/>
+<circle cx="240" cy="240" r="4" fill="#d4a37a"/><circle cx="615" cy="205" r="4" fill="#91a17c"/>
+</svg>
