@@ -192,3 +192,15 @@ a:hover { color: var(--accent); }
 .daily-corner .quote-next:hover{color:var(--accent-hover)}
 @media(max-width:850px){.daily-corner{grid-template-columns:1fr 1fr;gap:12px}.daily-corner .pet-card,.daily-corner .quote-card{padding:15px}.daily-corner .pet-button{flex-basis:96px;width:96px;height:110px}.daily-corner .pet-button img{width:100px;height:100px}}
 @media(max-width:700px){.daily-corner{grid-template-columns:1fr;padding-top:20px}.daily-corner .pet-card,.daily-corner .quote-card{min-height:140px}.daily-corner .pet-button{flex-basis:112px;width:112px;height:112px}.daily-corner .pet-button img{width:108px;height:108px}.daily-corner .quote-card blockquote{font-size:15px}}
+
+/* Rouge syntax highlighting for fenced code blocks */
+.article-content .highlight { margin: 18px 0 24px; overflow: auto; border: 1px solid var(--line); border-radius: 9px; background: var(--code); }
+.article-content .highlight pre { margin: 0; border: 0; border-radius: 0; }
+.article-content .highlight .c, .article-content .highlight .c1, .article-content .highlight .cm { color: #8b8175; font-style: italic; }
+.article-content .highlight .k, .article-content .highlight .kd, .article-content .highlight .kn, .article-content .highlight .kp { color: #8756a3; font-weight: 600; }
+.article-content .highlight .s, .article-content .highlight .s1, .article-content .highlight .s2, .article-content .highlight .sb { color: #63834e; }
+.article-content .highlight .m, .article-content .highlight .mi, .article-content .highlight .mf { color: #b06a35; }
+.article-content .highlight .nf, .article-content .highlight .na { color: #356f9b; }
+.article-content .highlight .nc, .article-content .highlight .nn { color: #9a653b; }
+.article-content .highlight .o, .article-content .highlight .ow { color: #77746d; }
+.article-content .highlight .err { color: #b42318; background: transparent; }
