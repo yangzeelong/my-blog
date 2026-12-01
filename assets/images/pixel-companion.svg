@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-labelledby="title desc">
+<title id="title">Desk companion cat</title><desc id="desc">A friendly warm orange cat sitting with a tiny green scarf.</desc>
+<ellipse cx="80" cy="143" rx="48" ry="8" fill="#d9cbb5" opacity=".45"/>
+<path d="M37 77 31 34q-1-9 8-4l31 24M123 77l6-43q1-9-8-4L90 54" fill="#d99a67" stroke="#9c6748" stroke-width="3" stroke-linejoin="round"/>
+<path d="m40 43 22 15-17 7ZM120 43 98 58l17 7Z" fill="#f2c4a4"/>
+<path d="M34 87c0-31 20-51 46-51s46 20 46 51v28c0 17-18 26-46 26s-46-9-46-26Z" fill="#e5ad7b" stroke="#9c6748" stroke-width="3"/>
+<path d="M46 94c4-9 12-14 20-11 7 3 8 12 2 18-7 8-18 5-22-7ZM114 94c-4-9-12-14-20-11-7 3-8 12-2 18 7 8 18 5 22-7Z" fill="#fff0d9"/>
+<ellipse cx="61" cy="83" rx="4" ry="6" fill="#493b32"/><ellipse cx="99" cy="83" rx="4" ry="6" fill="#493b32"/>
+<circle cx="62" cy="81" r="1.5" fill="#fff"/><circle cx="100" cy="81" r="1.5" fill="#fff"/>
+<path d="M76 96q4-5 8 0-4 5-8 0Z" fill="#a96e65"/>
+<path d="M80 100q-7 8-14 2m14-2q7 8 14 2" fill="none" stroke="#765343" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M49 98 22 94m28 10-25 5m86-11 27-4m-27 14 25 5" stroke="#9c6748" stroke-width="2" stroke-linecap="round"/>
+<path d="M55 125q25 13 50 0l-4 15H59Z" fill="#8e9f78"/><path d="m79 129 9 7-9 8-8-8Z" fill="#758b66"/>
+<path d="M43 133q-10 3-8 11m82-11q10 3 8 11" fill="none" stroke="#9c6748" stroke-width="3" stroke-linecap="round"/>
+</svg>
