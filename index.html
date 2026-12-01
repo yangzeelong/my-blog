@@ -29,6 +29,20 @@ title: 首页
     <div class="quote-bottom"><span id="quote-date"></span><button id="next-quote" type="button" class="quote-next">换一句 ↗</button></div>
   </div>
 </section>
+<section class="topics-preview">
+  <div class="section-heading"><div><p class="eyebrow">EXPLORE BY TOPIC</p><h2>按专题探索</h2></div><a class="subtle-link" href="{{ '/topics/' | relative_url }}">全部专题 ↗</a></div>
+  <div class="topic-grid">
+    {% for topic in site.data.topics %}
+    <a class="topic-card topic-{{ topic.slug }}" href="{{ topic.url | relative_url }}">
+      <span class="topic-number">{{ forloop.index | prepend: '0' }}</span>
+      <span class="topic-card-title">{{ topic.title }}</span>
+      <span class="topic-card-en">{{ topic.name }}</span>
+      <span class="topic-card-description">{{ topic.description }}</span>
+      <span class="topic-card-count">{{ site.categories[topic.category] | size }} 篇文章 <span aria-hidden="true">↗</span></span>
+    </a>
+    {% endfor %}
+  </div>
+</section>
 <section class="section-block">
   <div class="section-heading"><div><p class="eyebrow">LATEST WRITING</p><h2>最近更新</h2></div><a class="subtle-link" href="{{ '/archive/' | relative_url }}">全部文章 ↗</a></div>
   <div class="post-list">
