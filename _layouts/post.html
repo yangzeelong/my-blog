@@ -1,4 +1,8 @@
 ---
 layout: default
 ---
-<article class="article"><header class="article-header"><a class="back-link" href="{{ '/archive/' | relative_url }}">← 所有文章</a><p class="eyebrow">{{ page.date | date: "%Y · %m · %d" }}</p><h1>{{ page.title }}</h1>{% if page.description %}<p class="article-description">{{ page.description }}</p>{% endif %}<div class="tag-list">{% for tag in page.tags %}<span>{{ tag }}</span>{% endfor %}</div></header><div class="article-content">{{ content }}</div><footer class="article-end"><span>✳</span><p>感谢阅读，愿你今天也有新的收获。</p><a href="{{ '/archive/' | relative_url }}">继续阅读 →</a></footer></article>
+<article class="article"><header class="article-header"><a class="back-link" href="{{ '/archive/' | relative_url }}">← 所有文章</a><p class="eyebrow">{{ page.date | date: "%Y · %m · %d" }}</p><h1>{{ page.title }}</h1>{% if page.description %}<p class="article-description">{{ page.description }}</p>{% endif %}
+{% assign topic = site.data.topics | where: "category", page.categories.first | first %}
+{% if topic %}<p class="article-topic">专题：<a href="{{ topic.url | relative_url }}">{{ topic.title }} · {{ topic.name }}</a></p>{% endif %}
+{% if page.series %}<p class="article-series">系列：<a href="{{ '/series/' | relative_url }}#{{ page.series | slugify }}">{{ page.series }}</a></p>{% endif %}
+<div class="tag-list">{% for tag in page.tags %}<span>{{ tag }}</span>{% endfor %}</div></header><div class="article-content">{{ content }}</div><footer class="article-end"><span>✳</span><p>感谢阅读，愿你今天也有新的收获。</p><a href="{{ '/archive/' | relative_url }}">继续阅读 →</a></footer></article>
