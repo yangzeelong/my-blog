@@ -4,6 +4,21 @@ title: 文章归档
 permalink: /archive/
 ---
 <section class="page-intro"><p class="eyebrow">THE ARCHIVE</p><h1>文章归档</h1><p>所有想法，都从这里开始。</p></section>
-<div class="archive-tools"><label class="search-box">⌕ <input id="archive-filter" type="search" placeholder="筛选文章标题…" autocomplete="off"></label><span class="count-label">{{ site.posts.size }} 篇文章</span></div>
-<div id="archive-list">{% assign current_year = "" %}{% for post in site.posts %}{% assign year = post.date | date: "%Y" %}{% if year != current_year %}<h2 class="archive-year">{{ year }}</h2>{% assign current_year = year %}{% endif %}<article class="post-row archive-post" data-title="{{ post.title | downcase | escape }}"><time>{{ post.date | date: "%m.%d" }}</time><div class="post-row-main"><h3><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3><p>{{ post.description }}</p></div><span class="row-arrow">↗</span></article>{% endfor %}{% if site.posts.size == 0 %}<p class="empty-state">还没有文章，期待你的第一篇记录。</p>{% endif %}</div>
-<script>document.addEventListener('DOMContentLoaded',()=>{const i=document.getElementById('archive-filter');i?.addEventListener('input',()=>{const q=i.value.toLowerCase();document.querySelectorAll('.archive-post').forEach(e=>e.hidden=!e.dataset.title.includes(q));});});</script>
+<div class="archive-tools"><label class="search-box">⌕ <input id="archive-filter" type="search" placeholder="搜索标题、标签…" autocomplete="off"></label><span class="count-label">{{ site.posts.size }} 篇文章</span></div>
+<div class="archive-filters"><button class="filter-chip is-active" type="button" data-filter="all">全部</button>{% for topic in site.data.topics %}<button class="filter-chip" type="button" data-filter="{{ topic.category }}">{{ topic.title }}</button>{% endfor %}</div>
+<div id="archive-list">{% assign current_year = "" %}{% for post in site.posts %}{% assign year = post.date | date: "%Y" %}{% if year != current_year %}<h2 class="archive-year">{{ year }}</h2>{% assign current_year = year %}{% endif %}{% assign category_key = post.categories | first | default: "uncategorized" %}<article class="post-row archive-post" data-title="{{ post.title | downcase | escape }}" data-tags="{{ post.tags | join: ' ' | downcase | escape }}" data-category="{{ category_key | escape }}"><time>{{ post.date | date: "%m.%d" }}</time><div class="post-row-main"><h3><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3><p>{{ post.description }}</p><div class="tag-list">{% for tag in post.tags limit:4 %}<span>{{ tag }}</span>{% endfor %}</div></div><span class="row-arrow">↗</span></article>{% endfor %}{% if site.posts.size == 0 %}<p class="empty-state">还没有文章，期待你的第一篇记录。</p>{% endif %}</div>
+<script>
+document.addEventListener('DOMContentLoaded',()=>{
+  const input=document.getElementById('archive-filter');
+  const buttons=[...document.querySelectorAll('.filter-chip')];
+  const posts=[...document.querySelectorAll('.archive-post')];
+  let category='all';
+  const apply=()=>{
+    const q=(input?.value||'').toLowerCase();
+    posts.forEach(post=>post.hidden=!(post.dataset.category===category||category==='all')||!(post.dataset.title+' '+post.dataset.tags).includes(q));
+    document.querySelectorAll('.archive-year').forEach(year=>{let next=year.nextElementSibling;let visible=false;while(next&&next.classList.contains('archive-post')){if(!next.hidden)visible=true;next=next.nextElementSibling;}year.hidden=!visible;});
+  };
+  input?.addEventListener('input',apply);
+  buttons.forEach(button=>button.addEventListener('click',()=>{category=button.dataset.filter;buttons.forEach(item=>item.classList.toggle('is-active',item===button));apply();}));
+});
+</script>

@@ -1,0 +1,16 @@
+---
+layout: default
+title: 系列文章
+permalink: /series/
+---
+<section class="page-intro"><p class="eyebrow">FOLLOW A THREAD</p><h1>系列文章</h1><p>把有关联的文章串起来，按自己的节奏一步步读下去。</p></section>
+{% assign series_posts = site.posts | where_exp: "post", "post.series" %}
+{% assign grouped_series = series_posts | group_by: "series" %}
+<div class="series-list">
+{% for group in grouped_series %}
+<section class="series-card" id="{{ group.name | slugify }}"><div class="series-heading"><div><p class="eyebrow">ARTICLE SERIES</p><h2>{{ group.name }}</h2></div><span>{{ group.items.size }} 篇</span></div>
+{% for post in group.items reversed %}
+<article class="series-post"><time>{{ post.date | date: "%Y.%m.%d" }}</time><a href="{{ post.url | relative_url }}">{{ post.title }}</a></article>
+{% endfor %}</section>
+{% else %}<div class="empty-state">暂时还没有系列文章。给相关的文章设置相同的 series 字段，就会自动出现在这里。</div>{% endfor %}
+</div>

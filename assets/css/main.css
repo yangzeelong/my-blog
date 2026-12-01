@@ -97,3 +97,58 @@ a:hover { color: var(--accent); }
   .not-found-art { justify-self: center; max-width: 190px; }
 }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; } }
+
+/* Topic directory, filters and article series */
+.topics-preview { padding: 48px 0 12px; }
+.topic-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+.topic-card { min-width: 0; display: flex; flex-direction: column; align-items: flex-start; min-height: 206px; padding: 19px 17px 16px; border: 1px solid var(--line); border-radius: 12px; background: var(--paper); box-shadow: var(--shadow); transition: transform .2s ease, border-color .2s ease; }
+.topic-card:hover { transform: translateY(-3px); border-color: var(--accent); color: var(--text); }
+.topic-number { color: var(--accent); font: 11px 'DM Mono', monospace; }
+.topic-card-title { margin-top: 18px; font-size: 18px; font-weight: 600; letter-spacing: -.4px; }
+.topic-card-en { color: var(--accent); font: 10px 'DM Mono', monospace; letter-spacing: 1px; }
+.topic-card-description { margin-top: 10px; color: var(--muted); font-size: 11px; line-height: 1.7; }
+.topic-card-count { display: flex; justify-content: space-between; width: 100%; margin-top: auto; padding-top: 15px; color: var(--muted); font-size: 10px; }
+.topic-card-count span { color: var(--accent); }
+.topic-grid-page { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.topic-grid-page .topic-card { min-height: 220px; padding: 23px; }
+.topic-grid-page .topic-card-title { font-size: 22px; }
+.topic-note { margin: 30px 0 75px; padding: 17px 20px; border-left: 2px solid var(--accent); background: var(--surface); color: var(--muted); font-size: 12px; }
+.topic-total { display: inline-block; margin-top: 10px; color: var(--accent); font: 11px 'DM Mono', monospace; }
+.topic-toolbar { display: flex; justify-content: space-between; align-items: center; padding: 0 0 16px; border-bottom: 1px solid var(--line); }
+.topic-toolbar .back-link { margin: 0; }
+.topic-post-list { margin-bottom: 75px; }
+.article-topic, .article-series { margin: 8px 0; color: var(--muted); font-size: 12px; }
+.article-topic a, .article-series a { color: var(--accent); }
+.archive-filters { display: flex; flex-wrap: wrap; gap: 8px; margin: 15px 0 25px; }
+.filter-chip { border: 1px solid var(--line); border-radius: 99px; padding: 5px 13px; background: var(--paper); color: var(--muted); font: inherit; font-size: 11px; cursor: pointer; }
+.filter-chip:hover, .filter-chip.is-active { border-color: var(--accent); background: var(--soft); color: var(--accent); }
+.archive-post[hidden], .archive-year[hidden] { display: none; }
+.series-list { margin-bottom: 75px; }
+.series-card { margin-bottom: 30px; padding: 22px 24px; border: 1px solid var(--line); border-radius: 12px; background: var(--paper); }
+.series-heading { display: flex; justify-content: space-between; align-items: center; gap: 15px; padding-bottom: 13px; border-bottom: 1px solid var(--line); }
+.series-heading .eyebrow { margin-bottom: 3px; }
+.series-heading h2 { margin: 0; font-size: 20px; }
+.series-heading > span { color: var(--muted); font-size: 11px; }
+.series-post { display: flex; gap: 20px; padding: 12px 0 0; font-size: 13px; }
+.series-post time { flex: 0 0 85px; color: var(--muted); font: 10px 'DM Mono', monospace; }
+@media (max-width: 850px) { .topic-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 700px) {
+  .site-header nav { gap: 11px; font-size: 11px; }
+  .topic-grid-page { grid-template-columns: 1fr; }
+  .topic-card, .topic-grid-page .topic-card { min-height: 185px; }
+  .topic-toolbar { align-items: flex-start; gap: 12px; }
+  .series-card { padding: 18px 15px; }
+  .series-post { gap: 10px; }
+  .series-post time { flex-basis: 72px; }
+}
+
+/* Daily reality check — quote only */
+.daily-corner.daily-quote-only{display:block;padding:28px 0 8px}
+.daily-quote-only .quote-card{display:block;min-width:0;padding:20px 24px;border:1px solid var(--line);border-radius:13px;background:var(--paper);box-shadow:var(--shadow)}
+.daily-quote-only .quote-card .eyebrow{margin-bottom:6px;font-size:9px;letter-spacing:1.2px}
+.daily-quote-only .quote-card blockquote{margin:8px 0 5px;padding:0;border:0;background:none;font-size:18px;font-weight:600;line-height:1.65;color:var(--text)}
+.daily-quote-only .quote-translation{margin:0;color:var(--muted);font-size:12px;line-height:1.7}
+.daily-quote-only .quote-bottom{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:12px;padding-top:9px;border-top:1px solid var(--line);color:var(--muted);font:10px 'DM Mono',monospace}
+.daily-quote-only .quote-next{border:0;padding:3px 0 3px 8px;background:transparent;color:var(--accent);font:inherit;cursor:pointer}
+.daily-quote-only .quote-next:hover{color:var(--accent-hover)}
+@media(max-width:700px){.daily-corner.daily-quote-only{padding-top:20px}.daily-quote-only .quote-card{padding:16px}.daily-quote-only .quote-card blockquote{font-size:16px}}

@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 460" role="img" aria-labelledby="title desc">
-<title id="title">Pixel art coding desk</title><desc id="desc">A cozy pixel-art desk with a laptop, coffee, plant, lamp and sleeping cat.</desc>
+<title id="title">Pixel art coding desk</title><desc id="desc">A cozy pixel-art desk with a laptop, coffee, plant, lamp and notebook.</desc>
 <defs><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#a66f49" stroke-opacity=".07" stroke-width="1"/></pattern></defs>
 <rect x="22" y="18" width="676" height="424" rx="18" fill="#f0e8da"/><rect x="22" y="18" width="676" height="424" rx="18" fill="url(#grid)"/>
 <g shape-rendering="crispEdges">
@@ -12,7 +12,7 @@
 <rect x="170" y="266" width="14" height="26" fill="#78906e"/><rect x="156" y="252" width="14" height="14" fill="#78906e"/><rect x="184" y="238" width="14" height="28" fill="#78906e"/><rect x="198" y="252" width="14" height="14" fill="#78906e"/><rect x="142" y="266" width="14" height="14" fill="#78906e"/><rect x="156" y="280" width="56" height="12" fill="#78906e"/><rect x="156" y="292" width="56" height="10" fill="#b9784f"/>
 <rect x="510" y="274" width="54" height="18" fill="#f5e8d5"/><rect x="502" y="292" width="70" height="28" fill="#f5e8d5"/><rect x="514" y="320" width="46" height="8" fill="#f5e8d5"/><rect x="564" y="296" width="14" height="14" fill="#f5e8d5"/><rect x="524" y="282" width="26" height="8" fill="#a66f49"/>
 <rect x="372" y="300" width="12" height="12" fill="#f1d7b4"/><rect x="386" y="286" width="12" height="12" fill="#f1d7b4"/><rect x="400" y="272" width="12" height="12" fill="#f1d7b4"/>
-<rect x="590" y="310" width="14" height="14" fill="#f7f5f0"/><rect x="604" y="296" width="28" height="14" fill="#f7f5f0"/><rect x="632" y="310" width="14" height="14" fill="#f7f5f0"/><rect x="604" y="324" width="28" height="14" fill="#f7f5f0"/><rect x="618" y="296" width="5" height="5" fill="#493d3a"/><rect x="610" y="338" width="14" height="6" fill="#d58b5c"/>
+<rect x="588" y="300" width="58" height="38" fill="#8d5b43"/><rect x="590" y="298" width="56" height="36" fill="#f5e8d5"/><rect x="596" y="303" width="44" height="26" fill="#fffefa"/><rect x="596" y="303" width="5" height="26" fill="#d58b5c"/><rect x="606" y="310" width="26" height="3" fill="#d9c5a8"/><rect x="606" y="318" width="22" height="3" fill="#d9c5a8"/><rect x="620" y="290" width="5" height="25" fill="#493d3a"/><rect x="620" y="287" width="5" height="5" fill="#d58b5c"/>
 </g>
 <g fill="#a66f49"><rect x="242" y="62" width="8" height="8"/><rect x="256" y="48" width="8" height="8"/><rect x="270" y="62" width="8" height="8"/><rect x="656" y="92" width="8" height="8"/><rect x="670" y="78" width="8" height="8"/></g>
 </svg>
