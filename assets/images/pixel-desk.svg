@@ -1,18 +1,68 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 460" role="img" aria-labelledby="title desc">
-<title id="title">Pixel art coding desk</title><desc id="desc">A cozy pixel-art desk with a laptop, coffee, plant, lamp and notebook.</desc>
-<defs><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#a66f49" stroke-opacity=".07" stroke-width="1"/></pattern></defs>
-<rect x="22" y="18" width="676" height="424" rx="18" fill="#f0e8da"/><rect x="22" y="18" width="676" height="424" rx="18" fill="url(#grid)"/>
-<g shape-rendering="crispEdges">
-<rect x="86" y="94" width="128" height="14" fill="#d9c5a8"/><rect x="86" y="108" width="14" height="60" fill="#d9c5a8"/><rect x="200" y="108" width="14" height="60" fill="#d9c5a8"/><rect x="100" y="168" width="100" height="12" fill="#d9c5a8"/>
-<rect x="110" y="70" width="14" height="24" fill="#78906e"/><rect x="124" y="56" width="14" height="38" fill="#78906e"/><rect x="138" y="42" width="14" height="52" fill="#78906e"/><rect x="152" y="56" width="14" height="38" fill="#78906e"/><rect x="166" y="70" width="14" height="24" fill="#78906e"/><rect x="124" y="94" width="42" height="12" fill="#78906e"/>
-<rect x="510" y="82" width="14" height="14" fill="#d58b5c"/><rect x="524" y="68" width="14" height="14" fill="#d58b5c"/><rect x="538" y="54" width="14" height="14" fill="#d58b5c"/><rect x="552" y="68" width="14" height="14" fill="#d58b5c"/><rect x="566" y="82" width="14" height="14" fill="#d58b5c"/><rect x="538" y="96" width="14" height="14" fill="#d58b5c"/>
-<rect x="290" y="112" width="190" height="128" fill="#493d3a"/><rect x="304" y="126" width="162" height="100" fill="#292d32"/><rect x="318" y="144" width="42" height="8" fill="#e7b17e"/><rect x="368" y="144" width="56" height="8" fill="#8ea47d"/><rect x="318" y="164" width="72" height="8" fill="#d58b5c"/><rect x="398" y="164" width="42" height="8" fill="#e7b17e"/><rect x="318" y="184" width="34" height="8" fill="#8ea47d"/><rect x="360" y="184" width="64" height="8" fill="#e7b17e"/><rect x="276" y="240" width="218" height="16" fill="#a66f49"/><rect x="260" y="256" width="250" height="16" fill="#75503e"/><rect x="286" y="272" width="198" height="10" fill="#493d3a"/>
-<rect x="70" y="292" width="580" height="20" fill="#c88758"/><rect x="54" y="312" width="612" height="22" fill="#b9784f"/><rect x="70" y="334" width="580" height="18" fill="#8d5b43"/><rect x="96" y="352" width="18" height="42" fill="#75503e"/><rect x="608" y="352" width="18" height="42" fill="#75503e"/>
-<rect x="548" y="196" width="14" height="96" fill="#6f4a39"/><rect x="562" y="182" width="14" height="14" fill="#6f4a39"/><rect x="576" y="168" width="14" height="14" fill="#6f4a39"/><rect x="590" y="154" width="14" height="14" fill="#6f4a39"/><rect x="604" y="140" width="14" height="14" fill="#6f4a39"/><rect x="618" y="126" width="14" height="14" fill="#6f4a39"/><rect x="576" y="210" width="70" height="14" fill="#d58b5c"/><rect x="590" y="224" width="42" height="14" fill="#d58b5c"/><rect x="604" y="238" width="14" height="14" fill="#d58b5c"/><rect x="562" y="252" width="56" height="14" fill="#d58b5c"/>
-<rect x="170" y="266" width="14" height="26" fill="#78906e"/><rect x="156" y="252" width="14" height="14" fill="#78906e"/><rect x="184" y="238" width="14" height="28" fill="#78906e"/><rect x="198" y="252" width="14" height="14" fill="#78906e"/><rect x="142" y="266" width="14" height="14" fill="#78906e"/><rect x="156" y="280" width="56" height="12" fill="#78906e"/><rect x="156" y="292" width="56" height="10" fill="#b9784f"/>
-<rect x="510" y="274" width="54" height="18" fill="#f5e8d5"/><rect x="502" y="292" width="70" height="28" fill="#f5e8d5"/><rect x="514" y="320" width="46" height="8" fill="#f5e8d5"/><rect x="564" y="296" width="14" height="14" fill="#f5e8d5"/><rect x="524" y="282" width="26" height="8" fill="#a66f49"/>
-<rect x="372" y="300" width="12" height="12" fill="#f1d7b4"/><rect x="386" y="286" width="12" height="12" fill="#f1d7b4"/><rect x="400" y="272" width="12" height="12" fill="#f1d7b4"/>
-<rect x="588" y="300" width="58" height="38" fill="#8d5b43"/><rect x="590" y="298" width="56" height="36" fill="#f5e8d5"/><rect x="596" y="303" width="44" height="26" fill="#fffefa"/><rect x="596" y="303" width="5" height="26" fill="#d58b5c"/><rect x="606" y="310" width="26" height="3" fill="#d9c5a8"/><rect x="606" y="318" width="22" height="3" fill="#d9c5a8"/><rect x="620" y="290" width="5" height="25" fill="#493d3a"/><rect x="620" y="287" width="5" height="5" fill="#d58b5c"/>
-</g>
-<g fill="#a66f49"><rect x="242" y="62" width="8" height="8"/><rect x="256" y="48" width="8" height="8"/><rect x="270" y="62" width="8" height="8"/><rect x="656" y="92" width="8" height="8"/><rect x="670" y="78" width="8" height="8"/></g>
+<title id="title">A quiet coding desk</title>
+<desc id="desc">A warm, minimal illustration of a laptop on a wooden desk with a plant, books, coffee and a note. No cat.</desc>
+<defs>
+  <linearGradient id="panel" x1="0" y1="0" x2="0.9" y2="1"><stop stop-color="#f5eee1"/><stop offset="1" stop-color="#eee3d0"/></linearGradient>
+  <linearGradient id="desk" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#d6a477"/><stop offset="1" stop-color="#bd895e"/></linearGradient>
+  <linearGradient id="screen" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#354247"/><stop offset="1" stop-color="#273438"/></linearGradient>
+  <filter id="soft" x="-20%" y="-20%" width="140%" height="150%"><feGaussianBlur stdDeviation="12"/></filter>
+</defs>
+<rect x="18" y="16" width="684" height="420" rx="26" fill="url(#panel)"/>
+<ellipse cx="365" cy="382" rx="275" ry="22" fill="#d6c5a9" opacity=".34" filter="url(#soft)"/>
+<!-- window and plant -->
+<rect x="70" y="62" width="150" height="150" rx="12" fill="#fffaf1" stroke="#d9c8ad" stroke-width="5"/>
+<path d="M145 64v146M72 137h146" stroke="#d9c8ad" stroke-width="4"/>
+<path d="M112 166c-26-25-19-50 0-66 20 20 24 43 0 66Z" fill="#8fa17d"/>
+<path d="M145 169c-12-36 1-62 23-77 15 28 3 58-23 77Z" fill="#879c76"/>
+<path d="M158 180c5-29 24-48 48-51-1 30-18 48-48 51Z" fill="#91a47e"/>
+<path d="M112 181h68l-8 39h-51Z" fill="#c58f6b"/>
+<path d="M106 181h80" stroke="#b67d59" stroke-width="4" stroke-linecap="round"/>
+<!-- little plus -->
+<path d="M244 105h16m-8-8v16" stroke="#c18b62" stroke-width="3" stroke-linecap="round"/>
+<!-- note and soft circle -->
+<circle cx="595" cy="111" r="72" fill="#e8dcc7" opacity=".7"/>
+<path d="M526 62l123 6a8 8 0 0 1 8 9l-5 76a8 8 0 0 1-9 8l-119-7a8 8 0 0 1-8-9l5-75a8 8 0 0 1 5-8Z" fill="#fffaf2" stroke="#e2d4bf" stroke-width="2"/>
+<path d="M548 91h78M548 109h62M548 127h47" stroke="#c9ae8e" stroke-width="4" stroke-linecap="round"/>
+<path d="M638 78q13-19 25-2" fill="none" stroke="#a96f4c" stroke-width="3" stroke-linecap="round"/>
+<circle cx="648" cy="207" r="4" fill="#93a17d"/>
+<!-- books -->
+<rect x="118" y="263" width="86" height="15" rx="3" fill="#d6a477"/>
+<rect x="108" y="279" width="98" height="15" rx="3" fill="#8fa17d"/>
+<path d="M118 263h86" stroke="#e5bd91" stroke-width="2"/>
+<!-- laptop screen -->
+<rect x="274" y="137" width="210" height="145" rx="13" fill="#65594f"/>
+<rect x="283" y="146" width="192" height="127" rx="8" fill="#3a4242"/>
+<rect x="291" y="154" width="176" height="111" rx="5" fill="url(#screen)"/>
+<circle cx="379" cy="142" r="2.7" fill="#d6c4a7"/>
+<!-- code lines -->
+<path d="M313 181h46" stroke="#e2ad7b" stroke-width="5" stroke-linecap="round"/>
+<path d="M371 181h65" stroke="#9bb18b" stroke-width="5" stroke-linecap="round"/>
+<path d="M313 199h79" stroke="#d79a6d" stroke-width="5" stroke-linecap="round"/>
+<path d="M402 199h29" stroke="#9bb18b" stroke-width="5" stroke-linecap="round"/>
+<path d="M313 217h36" stroke="#e2ad7b" stroke-width="5" stroke-linecap="round"/>
+<path d="M359 217h76" stroke="#9bb18b" stroke-width="5" stroke-linecap="round"/>
+<path d="M313 235h63" stroke="#d9c6a8" stroke-width="5" stroke-linecap="round"/>
+<path d="M313 250h47" stroke="#d9c6a8" stroke-width="5" stroke-linecap="round"/>
+<!-- laptop lower case and keyboard -->
+<path d="M267 282h224l28 22H244Z" fill="#b7a795"/>
+<path d="M279 283h199l13 12H266Z" fill="#d0c0ad"/>
+<path d="M296 286h166" stroke="#9d8e7e" stroke-width="2" opacity=".7"/>
+<path d="M345 299h65" stroke="#958577" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M253 304h273" stroke="#a99580" stroke-width="3" stroke-linecap="round"/>
+<!-- coffee cup -->
+<ellipse cx="580" cy="291" rx="27" ry="8" fill="#8d654d"/>
+<path d="M553 291v31q0 8 27 8t27-8v-31" fill="#f8f2e8" stroke="#cdb99f" stroke-width="3"/>
+<path d="M607 299h10q17 0 13 15-3 12-18 9" fill="none" stroke="#cdb99f" stroke-width="5" stroke-linecap="round"/>
+<ellipse cx="580" cy="291" rx="27" ry="7" fill="#8a6049"/>
+<path d="M568 275c-8-12 9-14 1-26m14 26c-8-12 9-14 1-26" fill="none" stroke="#fffaf1" stroke-width="3" stroke-linecap="round" opacity=".9"/>
+<!-- desk top -->
+<rect x="54" y="306" width="612" height="23" rx="11" fill="url(#desk)"/>
+<path d="M65 309h590" stroke="#e5bd91" stroke-width="3" stroke-linecap="round" opacity=".8"/>
+<path d="M76 329v73q0 8 7 8t7-8v-73M630 329v73q0 8 7 8t7-8v-73" fill="#8d654d"/>
+<path d="M90 348h540" stroke="#d9c3a4" stroke-width="3" opacity=".65"/>
+<path d="M92 365h536" stroke="#e9dcc7" stroke-width="2" opacity=".6"/>
+<!-- small accent dots -->
+<circle cx="245" cy="246" r="4" fill="#d4a176"/>
+<circle cx="666" cy="245" r="3.5" fill="#91a17e"/>
+<path d="M242 194h12m-6-6v12" stroke="#c18b62" stroke-width="2.5" stroke-linecap="round"/>
 </svg>
