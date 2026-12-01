@@ -2,49 +2,48 @@
 layout: default
 title: 首页
 ---
-<section class="hero">
+<section class="hero pixel-hero">
   <div class="hero-copy-block">
-    <p class="eyebrow">PERSONAL NOTES · EST. 2026</p>
-    <h1>把复杂的事，<br><span>慢慢想清楚。</span></h1>
-    <p class="hero-copy">这里记录工程实践、技术探索，以及日常生活里的小小思考。</p>
-    <a class="text-link" href="{{ '/archive/' | relative_url }}">浏览全部文章 →</a>
+    <p class="welcome-pill"><span>🐱</span> Welcome to my blog</p>
+    <h1>Yang's Blog</h1>
+    <p class="hero-copy">记录技术学习、工程实践与个人思考，<br>在代码、模型与系统之间持续探索。</p>
+    <div class="hero-actions">
+      <a class="primary-action" href="{{ '/archive/' | relative_url }}">浏览文章 <span>→</span></a>
+      <a class="secondary-action" href="{{ '/topics/' | relative_url }}">📁 查看专题</a>
+    </div>
   </div>
-  <div class="hero-art">
-    <img src="{{ '/assets/images/cozy-desk-cat.svg' | relative_url }}" alt="暖色系插画风的工作桌，电脑、咖啡、绿植和一只放松的橘白猫" width="720" height="460">
-    <span class="art-caption">A LITTLE SPACE TO THINK & BUILD</span>
-  </div>
-</section>
-<section class="daily-corner" aria-label="每日角落">
-  <div class="pet-card">
-    <button class="pet-button" id="pet-button" type="button" aria-label="摸摸小猫">
-      <img src="{{ '/assets/images/pixel-cat.svg' | relative_url }}" alt="像素小猫" width="180" height="150">
-      <span class="pet-hint">摸摸我</span>
-    </button>
-    <div class="pet-copy"><p class="eyebrow">DESK COMPANION</p><h2>今天也一起加油。</h2><p id="pet-message" aria-live="polite">喵。先喝口水，再继续。</p></div>
-  </div>
-  <div class="quote-card">
-    <p class="eyebrow">A DAILY REALITY CHECK · 每日清醒剂</p>
-    <blockquote id="daily-quote">不必急着证明自己，先把眼前的事做好。</blockquote>
-    <p id="daily-translation" class="quote-translation">You don't have to prove yourself today. Just do the work in front of you.</p>
-    <div class="quote-bottom"><span id="quote-date"></span><button id="next-quote" type="button" class="quote-next">换一句 ↗</button></div>
+  <div class="hero-art pixel-hero-art">
+    <img src="{{ '/assets/images/pixel-desk.svg' | relative_url }}" alt="像素风程序员桌面，有电脑、植物、台灯和打盹的小猫" width="720" height="460">
   </div>
 </section>
-<section class="topics-preview">
-  <div class="section-heading"><div><p class="eyebrow">EXPLORE BY TOPIC</p><h2>按专题探索</h2></div><a class="subtle-link" href="{{ '/topics/' | relative_url }}">全部专题 ↗</a></div>
-  <div class="topic-grid">
-    {% for topic in site.data.topics %}
-    <a class="topic-card topic-{{ topic.slug }}" href="{{ topic.url | relative_url }}">
-      <span class="topic-number">{{ forloop.index | prepend: '0' }}</span>
-      <span class="topic-card-title">{{ topic.title }}</span>
-      <span class="topic-card-en">{{ topic.name }}</span>
-      <span class="topic-card-description">{{ topic.description }}</span>
-      <span class="topic-card-count">{{ site.categories[topic.category] | size }} 篇文章 <span aria-hidden="true">↗</span></span>
-    </a>
-    {% endfor %}
+
+<section class="home-feature-grid">
+  <div class="home-topics-panel">
+    <div class="feature-heading"><h2><span>📁</span> 专题览</h2><a href="{{ '/topics/' | relative_url }}">全部专题 →</a></div>
+    <div class="home-topic-grid">
+      {% for topic in site.data.topics %}
+      <a class="home-topic-card" href="{{ topic.url | relative_url }}">
+        <span class="home-topic-icon">{% case topic.slug %}{% when 'llm' %}🤖{% when 'engineering' %}💻{% when 'thinking' %}📝{% when 'projects' %}🚀{% else %}📚{% endcase %}</span>
+        <span class="home-topic-info"><strong>{{ topic.title }}</strong><small>{{ topic.description }}</small></span>
+        <span class="home-topic-count">{{ site.categories[topic.category] | size }} 篇</span>
+      </a>
+      {% endfor %}
+    </div>
+  </div>
+  <div class="home-quote-panel">
+    <div class="feature-heading"><h2><span>🗓️</span> 每日清醒剂 <span class="sparkle">✦</span></h2><button id="next-quote" class="quote-refresh" type="button" aria-label="换一句">⟳</button></div>
+    <div class="home-quote-content">
+      <button class="pet-button" id="pet-button" type="button" aria-label="摸摸小猫">
+        <img src="{{ '/assets/images/pixel-cat.svg' | relative_url }}" alt="陪伴你的小猫" width="180" height="150">
+      </button>
+      <div class="home-quote-text"><span class="quote-mark">“</span><blockquote id="daily-quote">不必急着证明自己，先把眼前的事做好。</blockquote><p id="daily-translation" class="quote-translation">You don't have to prove yourself today. Just do the work in front of you.</p><p class="pet-message" id="pet-message" aria-live="polite">喵，今天也陪你认真生活。</p></div>
+    </div>
+    <div class="quote-bottom"><span id="quote-date"></span><span class="quote-dots">● ○ ○ ○ ○ ○</span></div>
   </div>
 </section>
-<section class="section-block">
-  <div class="section-heading"><div><p class="eyebrow">LATEST WRITING</p><h2>最近更新</h2></div><a class="subtle-link" href="{{ '/archive/' | relative_url }}">全部文章 ↗</a></div>
+
+<section class="section-block home-latest">
+  <div class="section-heading"><div><h2>🕒 最新文章</h2></div><a class="subtle-link" href="{{ '/archive/' | relative_url }}">查看全部 →</a></div>
   <div class="post-list">
   {% for post in site.posts limit:6 %}
     <article class="post-row"><time>{{ post.date | date: "%Y.%m.%d" }}</time><div class="post-row-main"><h3><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3><p>{{ post.description | default: post.excerpt | strip_html | truncate: 110 }}</p><div class="tag-list">{% for tag in post.tags limit:3 %}<span>{{ tag }}</span>{% endfor %}</div></div><span class="row-arrow">↗</span></article>
