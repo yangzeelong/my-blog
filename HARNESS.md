@@ -73,12 +73,13 @@ If dependencies or Ruby are unavailable, do not pretend the build passed. Perfor
 
 - The editor is served at `https://yangzeelong.github.io/my-blog/admin/` after the CMS change is merged and deployed.
 - `admin/config.yml` maps the existing `_posts/` Markdown collection and its `layout`, `title`, `date`, `description`, `categories`, `series`, `tags`, and `body` fields.
-- `publish_mode: editorial_workflow` keeps unpublished work on CMS branches and tracks each draft through a GitHub pull request. Repeated saves create commits on that draft branch, not on `main`.
-- `backend.squash_merges: true` requests a squash merge when publishing, so the published article lands on `main` as one commit.
-- GitHub OAuth requires a separate OAuth proxy. The current config contains a deliberate placeholder for the Cloudflare Worker URL; replace it after deploying the Worker. Never put the OAuth client secret or any personal access token in this repository.
-- For OAuth setup, create a GitHub OAuth App with callback URL `<worker-url>/callback`, deploy the Decap Cloudflare Worker proxy, store `GITHUB_OAUTH_ID` and `GITHUB_OAUTH_SECRET` as Worker secrets, then set `backend.base_url` to the Worker URL.
-- Do not use the CMS until the OAuth URL placeholder has been replaced and authentication has been tested.
-- GitHub Actions remains responsible for building and deploying the site after a draft PR is published to `main`.
+- `backend.name: turbo-github` and `backend.turbo_site_id` connect the CMS to the Decap Turbo site. The Site ID is managed in the Turbo dashboard; the repository and default branch are configured on that site's Overview page.
+- `backend.branch: main` selects the production content branch. Do not change it to the CMS implementation feature branch.
+- `publish_mode: editorial_workflow` keeps unpublished work on CMS branches and tracks each draft through a GitHub pull request. Repeated saves add commits to the draft branch rather than directly to `main`.
+- `backend.squash_merges: true` asks Decap's editorial workflow to squash the draft pull request when publishing, so the published entry is represented by one commit on the target branch.
+- Decap Turbo provides the hosted authentication and GitHub API proxy. Do not add a separate OAuth Worker, OAuth client secret, or personal access token to this repository.
+- The CMS login is restricted to the Admin interface URL(s) registered for this site in the Decap Turbo dashboard.
+- GitHub Actions remains responsible for building and deploying the site after changes reach `main`.
 
 ## 5. Frontend implementation checks
 
