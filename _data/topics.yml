@@ -1,0 +1,24 @@
+- category: llm
+  slug: llm
+  title: 大语言模型
+  name: LLM
+  description: 模型原理、训练微调、RAG、Agent 与推理部署。
+  url: /topics/llm/
+- category: engineering
+  slug: engineering
+  title: 工程实践
+  name: Engineering
+  description: C++、Python、模型部署、边缘计算与性能优化。
+  url: /topics/engineering/
+- category: thinking
+  slug: thinking
+  title: 技术思考
+  name: Thinking
+  description: 学习记录、技术观点，以及值得反复琢磨的问题。
+  url: /topics/thinking/
+- category: projects
+  slug: projects
+  title: 项目记录
+  name: Projects
+  description: 个人项目、工具开发、过程复盘与实践总结。
+  url: /topics/projects/
