@@ -68,16 +68,14 @@ collections:
         name: tags
         widget: list
         required: false
-      - label: 正文
+      - label: 正文（Markdown）
         name: body
         widget: richtext
         modes:
-          - rich_text
           - raw
-        editor_components:
-          - image
-          - code-block
         hint: |
-          支持可视化编辑与 Markdown 原文切换。技术文章建议使用 Markdown 模式。
-          引用站内文章： [文章标题]({{ site.baseurl }}{% post_url YYYY-MM-DD-文章文件名 %})。
-          将示例中的日期和文件名替换为目标文章文件名（去掉 .md）；例如 2026-12-01-test。
+          正文统一使用 Markdown 原文编写，保存到文章 .md 文件中。
+          代码请使用带语言标识的围栏代码块，例如：```cpp。
+          表格使用标准 Markdown 表格语法。
+          站内文章链接可使用 Jekyll： [文章标题]({% post_url YYYY-MM-DD-文章文件名 %})。
+          将示例中的日期和文件名替换为目标文章文件名（去掉 .md）。
