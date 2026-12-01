@@ -10,6 +10,7 @@ Operational guide for agents and maintainers working on this repository.
 - Generator: Jekyll
 - Hosting and deployment: GitHub Pages via GitHub Actions
 - Primary content: Markdown posts in `_posts/`
+- Content management: Pages CMS (hosted at https://app.pagescms.org), configured by `.pages.yml`
 - There is currently no `package.json` or Node-based build pipeline. Do not invent npm commands.
 
 Read `AGENTS.md` for product, design, scope, and collaboration rules.
@@ -27,6 +28,7 @@ Common locations (inspect the current tree before relying on this list):
 - `assets/images/` — illustrations and other image assets
 - `topics/`, `series/`, `archive/` — topic, series, and archive pages
 - `_config.yml` — Jekyll configuration
+- `.pages.yml` — Pages CMS content editor configuration
 - `.github/workflows/pages.yml` — GitHub Pages build and deployment workflow
 
 Do not create a parallel structure when an existing location already serves the purpose.
@@ -66,6 +68,14 @@ If dependencies or Ruby are unavailable, do not pretend the build passed. Perfor
 - Use fenced code blocks with an appropriate language identifier.
 - For tables, keep headers meaningful and avoid unnecessarily wide layouts.
 - Do not change an existing post's date or permalink casually; those may be public URLs.
+
+### Editing and publishing with Pages CMS
+
+- Open https://app.pagescms.org, sign in with GitHub, install/authorize the Pages CMS GitHub App for `yangzeelong/my-blog`, then select this repository.
+- The root `.pages.yml` exposes the `_posts/` collection and the blog's existing front-matter fields.
+- Pages CMS writes Markdown changes as Git commits. GitHub Actions then builds and deploys the site; Pages CMS itself does not deploy it.
+- Do not add a GitHub token, OAuth secret, or other credential to this repository.
+- If the CMS does not show the expected fields or collection, validate `.pages.yml` in Pages CMS before changing the Jekyll content model.
 
 ## 5. Frontend implementation checks
 
