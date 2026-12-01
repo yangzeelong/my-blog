@@ -14,6 +14,21 @@ title: 首页
     <span class="art-caption">A LITTLE SPACE TO THINK & BUILD</span>
   </div>
 </section>
+<section class="daily-corner" aria-label="每日角落">
+  <div class="pet-card">
+    <button class="pet-button" id="pet-button" type="button" aria-label="摸摸小猫">
+      <img src="{{ '/assets/images/pixel-cat.svg' | relative_url }}" alt="像素小猫" width="180" height="150">
+      <span class="pet-hint">摸摸我</span>
+    </button>
+    <div class="pet-copy"><p class="eyebrow">DESK COMPANION</p><h2>今天也一起加油。</h2><p id="pet-message" aria-live="polite">喵。先喝口水，再继续。</p></div>
+  </div>
+  <div class="quote-card">
+    <p class="eyebrow">A DAILY REALITY CHECK · 每日清醒剂</p>
+    <blockquote id="daily-quote">不必急着证明自己，先把眼前的事做好。</blockquote>
+    <p id="daily-translation" class="quote-translation">You don't have to prove yourself today. Just do the work in front of you.</p>
+    <div class="quote-bottom"><span id="quote-date"></span><button id="next-quote" type="button" class="quote-next">换一句 ↗</button></div>
+  </div>
+</section>
 <section class="section-block">
   <div class="section-heading"><div><p class="eyebrow">LATEST WRITING</p><h2>最近更新</h2></div><a class="subtle-link" href="{{ '/archive/' | relative_url }}">全部文章 ↗</a></div>
   <div class="post-list">
