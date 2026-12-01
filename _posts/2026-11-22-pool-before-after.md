@@ -3,7 +3,7 @@ layout: post
 title: "线程池之前和之后，到底差多少"
 date: 2026-11-22 20:00:00 +0800
 description: "对比 NexusFlow 线程池与每模块独立线程的吞吐、延迟、每核效率，以及 WSL2 测试中的两态现象。"
-categories: [工程实践]
+categories: [engineering]
 tags: [C++, NexusFlow, 线程池, Benchmark, WSL2]
 ---
 
