@@ -28,6 +28,8 @@ collections:
     sortable_fields:
       - date
       - title
+    editor:
+      visualEditing: true
     fields:
       - label: Layout
         name: layout
@@ -72,3 +74,10 @@ collections:
         modes:
           - rich_text
           - raw
+        editor_components:
+          - image
+          - code-block
+        hint: |
+          支持可视化编辑与 Markdown 原文切换。技术文章建议使用 Markdown 模式。
+          引用站内文章： [文章标题]({{ site.baseurl }}{% post_url YYYY-MM-DD-文章文件名 %})。
+          将示例中的日期和文件名替换为目标文章文件名（去掉 .md）；例如 2026-12-01-test。
