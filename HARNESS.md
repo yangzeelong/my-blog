@@ -10,7 +10,7 @@ Operational guide for agents and maintainers working on this repository.
 - Generator: Jekyll
 - Hosting and deployment: GitHub Pages via GitHub Actions
 - Primary content: Markdown posts in `_posts/`
-- Content management: Pages CMS (hosted at https://app.pagescms.org), configured by `.pages.yml`
+- Content management: Decap CMS at `/admin/`, configured by `admin/config.yml`
 - There is currently no `package.json` or Node-based build pipeline. Do not invent npm commands.
 
 Read `AGENTS.md` for product, design, scope, and collaboration rules.
@@ -28,7 +28,7 @@ Common locations (inspect the current tree before relying on this list):
 - `assets/images/` — illustrations and other image assets
 - `topics/`, `series/`, `archive/` — topic, series, and archive pages
 - `_config.yml` — Jekyll configuration
-- `.pages.yml` — Pages CMS content editor configuration
+- `admin/` — Decap CMS admin interface and configuration
 - `.github/workflows/pages.yml` — GitHub Pages build and deployment workflow
 
 Do not create a parallel structure when an existing location already serves the purpose.
@@ -69,13 +69,17 @@ If dependencies or Ruby are unavailable, do not pretend the build passed. Perfor
 - For tables, keep headers meaningful and avoid unnecessarily wide layouts.
 - Do not change an existing post's date or permalink casually; those may be public URLs.
 
-### Editing and publishing with Pages CMS
+### Editing and publishing with Decap CMS
 
-- Open https://app.pagescms.org, sign in with GitHub, install/authorize the Pages CMS GitHub App for `yangzeelong/my-blog`, then select this repository.
-- The root `.pages.yml` exposes the `_posts/` collection and the blog's existing front-matter fields.
-- Pages CMS writes Markdown changes as Git commits. GitHub Actions then builds and deploys the site; Pages CMS itself does not deploy it.
-- Do not add a GitHub token, OAuth secret, or other credential to this repository.
-- If the CMS does not show the expected fields or collection, validate `.pages.yml` in Pages CMS before changing the Jekyll content model.
+- The editor is served at `https://yangzeelong.github.io/my-blog/admin/` after the CMS change is merged and deployed.
+- `admin/config.yml` maps the existing `_posts/` Markdown collection and its `layout`, `title`, `date`, `description`, `categories`, `series`, `tags`, and `body` fields.
+- `backend.name: turbo-github` and `backend.turbo_site_id` connect the CMS to the Decap Turbo site. The Site ID is managed in the Turbo dashboard; the repository and default branch are configured on that site's Overview page.
+- `backend.branch: main` selects the production content branch. Do not change it to the CMS implementation feature branch.
+- `publish_mode: editorial_workflow` keeps unpublished work on CMS branches and tracks each draft through a GitHub pull request. Repeated saves add commits to the draft branch rather than directly to `main`.
+- `backend.squash_merges: true` asks Decap's editorial workflow to squash the draft pull request when publishing, so the published entry is represented by one commit on the target branch.
+- Decap Turbo provides the hosted authentication and GitHub API proxy. Do not add a separate OAuth Worker, OAuth client secret, or personal access token to this repository.
+- The CMS login is restricted to the Admin interface URL(s) registered for this site in the Decap Turbo dashboard.
+- GitHub Actions remains responsible for building and deploying the site after changes reach `main`.
 
 ## 5. Frontend implementation checks
 
@@ -123,5 +127,5 @@ Keep the handoff concise and include:
 - Summary of files or behavior changed.
 - Validation performed and its result.
 - Commit or pull request reference, when applicable.
-- GitHub Actions / deployment state (success, pending, failed, or not triggered).
+- GitHub Actions / deployment status (success, pending, failed, or not triggered).
 - Any known limitation or follow-up that genuinely remains.

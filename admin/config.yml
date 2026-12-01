@@ -1,0 +1,73 @@
+backend:
+  name: turbo-github
+  turbo_site_id: 08f655e4-ec42-48f3-968b-4cb3b87eb44b
+  branch: main
+  # Publish draft PRs as a single commit on main.
+  squash_merges: true
+
+publish_mode: editorial_workflow
+locale: zh_Hans
+site_url: https://yangzeelong.github.io/my-blog/
+display_url: https://yangzeelong.github.io/my-blog/
+
+media_folder: assets/images/uploads
+public_folder: /my-blog/assets/images/uploads
+
+collections:
+  - name: posts
+    label: 文章
+    label_singular: 文章
+    folder: _posts
+    create: true
+    delete: true
+    extension: md
+    format: frontmatter
+    slug: "{{year}}-{{month}}-{{day}}-{{slug}}"
+    summary: "{{title}}"
+    sortable_fields:
+      - date
+      - title
+    fields:
+      - label: Layout
+        name: layout
+        widget: hidden
+        default: post
+      - label: 标题
+        name: title
+        widget: string
+      - label: 日期
+        name: date
+        widget: datetime
+        format: "YYYY-MM-DD HH:mm:ss ZZ"
+        picker_utc: false
+      - label: 摘要
+        name: description
+        widget: text
+        required: false
+      - label: 主题分类
+        name: categories
+        widget: select
+        multiple: true
+        options:
+          - label: 大语言模型
+            value: llm
+          - label: 工程实践
+            value: engineering
+          - label: 技术思考
+            value: thinking
+          - label: 项目记录
+            value: projects
+      - label: 系列
+        name: series
+        widget: string
+        required: false
+      - label: 标签
+        name: tags
+        widget: list
+        required: false
+      - label: 正文
+        name: body
+        widget: richtext
+        modes:
+          - rich_text
+          - raw
