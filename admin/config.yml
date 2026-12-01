@@ -6,6 +6,7 @@ backend:
   squash_merges: true
 
 publish_mode: editorial_workflow
+show_preview_links: false
 locale: zh_Hans
 site_url: https://yangzeelong.github.io/my-blog/
 display_url: https://yangzeelong.github.io/my-blog/
