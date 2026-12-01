@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 460" role="img" aria-labelledby="title desc">
-<title id="title">Pixel art coding desk</title><desc id="desc">A cozy pixel-art desk with a laptop, coffee, plant, lamp and sleeping cat.</desc>
+<title id="title">Pixel art coding desk</title><desc id="desc">A cozy pixel-art desk with a laptop, coffee, leafy plant, lamp and notebook.</desc>
 <defs><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#a66f49" stroke-opacity=".07" stroke-width="1"/></pattern></defs>
 <rect x="22" y="18" width="676" height="424" rx="18" fill="#f0e8da"/><rect x="22" y="18" width="676" height="424" rx="18" fill="url(#grid)"/>
 <g shape-rendering="crispEdges">
