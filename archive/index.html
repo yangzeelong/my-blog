@@ -1,0 +1,9 @@
+---
+layout: default
+title: 文章归档
+permalink: /archive/
+---
+<section class="page-intro"><p class="eyebrow">THE ARCHIVE</p><h1>文章归档</h1><p>所有想法，都从这里开始。</p></section>
+<div class="archive-tools"><label class="search-box">⌕ <input id="archive-filter" type="search" placeholder="筛选文章标题…" autocomplete="off"></label><span class="count-label">{{ site.posts.size }} 篇文章</span></div>
+<div id="archive-list">{% assign current_year = "" %}{% for post in site.posts %}{% assign year = post.date | date: "%Y" %}{% if year != current_year %}<h2 class="archive-year">{{ year }}</h2>{% assign current_year = year %}{% endif %}<article class="post-row archive-post" data-title="{{ post.title | downcase | escape }}"><time>{{ post.date | date: "%m.%d" }}</time><div class="post-row-main"><h3><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3><p>{{ post.description }}</p></div><span class="row-arrow">↗</span></article>{% endfor %}{% if site.posts.size == 0 %}<p class="empty-state">还没有文章，期待你的第一篇记录。</p>{% endif %}</div>
+<script>document.addEventListener('DOMContentLoaded',()=>{const i=document.getElementById('archive-filter');i?.addEventListener('input',()=>{const q=i.value.toLowerCase();document.querySelectorAll('.archive-post').forEach(e=>e.hidden=!e.dataset.title.includes(q));});});</script>

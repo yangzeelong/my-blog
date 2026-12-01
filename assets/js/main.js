@@ -1,0 +1,1 @@
+(() => {const b=document.querySelector('.theme-toggle');if(!b)return;b.addEventListener('click',()=>{const d=document.documentElement.dataset.theme!=='dark';if(d)document.documentElement.dataset.theme='dark';else delete document.documentElement.dataset.theme;try{localStorage.setItem('theme',d?'dark':'light')}catch(_){}})})();
