@@ -167,3 +167,28 @@ a:hover { color: var(--accent); }
 .daily-quote-only .quote-next{border:0;padding:3px 0 3px 8px;background:transparent;color:var(--accent);font:inherit;cursor:pointer}
 .daily-quote-only .quote-next:hover{color:var(--accent-hover)}
 @media(max-width:700px){.daily-corner.daily-quote-only{padding-top:20px}.daily-quote-only .quote-card{grid-template-columns:58px minmax(0,1fr);gap:13px;padding:14px}.daily-quote-only .quote-illustration{width:58px;height:58px}.daily-quote-only .quote-card blockquote{font-size:15px}.daily-quote-only .quote-translation{font-size:10px}.daily-quote-only .quote-heading{gap:6px}}
+
+/* Desk companion + daily reality check */
+.daily-corner{display:grid;grid-template-columns:1fr 1.2fr;gap:18px;padding:30px 0 8px}
+.daily-corner .pet-card,.daily-corner .quote-card{display:flex;align-items:center;min-width:0;min-height:168px;padding:18px 22px;border:1px solid var(--line);border-radius:14px;background:var(--paper);box-shadow:var(--shadow)}
+.daily-corner .pet-card{gap:18px}
+.daily-corner .pet-button{flex:0 0 140px;display:grid;place-items:center;width:140px;height:132px;padding:0;border:0;background:transparent;cursor:pointer}
+.daily-corner .pet-button img{display:block;width:132px;height:132px;object-fit:contain;transition:transform .2s ease}
+.daily-corner .pet-button:hover img{transform:translateY(-3px) rotate(-2deg)}
+.daily-corner .pet-button.is-bouncing img{animation:companion-bounce .48s ease}
+@keyframes companion-bounce{0%,100%{transform:translateY(0)}35%{transform:translateY(-12px)}65%{transform:translateY(0)}}
+.daily-corner .pet-copy{min-width:0}
+.daily-corner .pet-copy .eyebrow,.daily-corner .quote-heading .eyebrow{margin:0 0 7px;font-size:9px;letter-spacing:1.4px}
+.daily-corner .pet-copy h2{margin:0 0 5px;font-size:16px;font-weight:600}
+.daily-corner .pet-copy>p:last-child{margin:0;color:var(--muted);font-size:12px}
+.daily-corner .quote-card{display:block;padding:19px 23px}
+.daily-corner .quote-content{min-width:0;width:100%}
+.daily-corner .quote-heading{display:flex;align-items:center;gap:9px;margin-bottom:5px}
+.daily-corner .quote-heading-cn{color:var(--muted);font-size:10px}
+.daily-corner .quote-card blockquote{margin:5px 0 4px;padding:0;border:0;background:none;font-size:16px;font-weight:600;line-height:1.55;color:var(--text)}
+.daily-corner .quote-translation{margin:0;color:var(--muted);font-size:11px;line-height:1.55}
+.daily-corner .quote-bottom{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:9px;padding-top:7px;border-top:1px solid var(--line);color:var(--muted);font:10px 'DM Mono',monospace}
+.daily-corner .quote-next{border:0;padding:3px 0 3px 8px;background:transparent;color:var(--accent);font:inherit;cursor:pointer}
+.daily-corner .quote-next:hover{color:var(--accent-hover)}
+@media(max-width:850px){.daily-corner{grid-template-columns:1fr 1fr;gap:12px}.daily-corner .pet-card,.daily-corner .quote-card{padding:15px}.daily-corner .pet-button{flex-basis:96px;width:96px;height:110px}.daily-corner .pet-button img{width:100px;height:100px}}
+@media(max-width:700px){.daily-corner{grid-template-columns:1fr;padding-top:20px}.daily-corner .pet-card,.daily-corner .quote-card{min-height:140px}.daily-corner .pet-button{flex-basis:112px;width:112px;height:112px}.daily-corner .pet-button img{width:108px;height:108px}.daily-corner .quote-card blockquote{font-size:15px}}
