@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 88" shape-rendering="crispEdges">
+<path fill="#594238" d="M25 5h24v4h4v19h-4V17H25v11h-4V13h4z"/><path fill="#F1C9A5" d="M25 17h24v16h-4v4H29v-4h-4z"/><path fill="#392E2A" d="M30 24h4v4h-4zM41 24h4v4h-4z"/><path fill="#F1C9A5" d="M33 37h8v5h-8z"/>
+<path fill="#A9433F" d="M25 42h24v5h4v26H21V47h4z"/><path fill="#9BAAB4" d="M29 42h16v4h4v22H25V46h4z"/><path fill="#D9E1E3" d="M33 46h8v4h4v10H29V50h4z"/><path fill="#E8B85B" d="M35 50h4v4h4v4h-4v4h-4v-4h-4v-4h4z"/>
+<path fill="#D9E1E3" d="M21 42h8v5h-4v4h-4zM45 42h8v9h-4v-4h-4z"/><path fill="#9BAAB4" d="M17 48h4v16h-4zM53 48h4v16h-4z"/><path fill="#F1C9A5" d="M17 64h4v4h-4zM53 64h4v4h-4z"/><path fill="#596C7B" d="M25 68h8v11h-8zM41 68h8v11h-8z"/><path fill="#594238" d="M21 79h12v4H21zM41 79h12v4H41z"/>
+<!-- forward shield -->
+<path fill="#527D91" d="M4 40h18v23l-9 9-9-9z"/><path fill="#D9E1E3" d="M10 45h6v17h-6zM7 51h12v5H7z"/><path fill="#E8B85B" d="M10 51h6v5h-6z"/>
+<!-- lowered sword -->
+<path fill="#DDE8EC" d="M64 45h4v22h-4z"/><path fill="#F3D27A" d="M60 43h12v4H60zM64 67h4v7h-4z"/><path fill="#594238" d="M64 74h4v5h-4z"/>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 88" shape-rendering="crispEdges">
+<path fill="#594238" d="M25 5h24v4h4v19h-4V17H25v11h-4V13h4z"/><path fill="#F1C9A5" d="M25 17h24v16h-4v4H29v-4h-4z"/><path fill="#392E2A" d="M30 24h4v4h-4zM41 24h4v4h-4z"/><path fill="#F1C9A5" d="M33 37h8v5h-8z"/>
+<path fill="#A9433F" d="M25 42h24v5h4v26H21V47h4z"/><path fill="#9BAAB4" d="M29 42h16v4h4v22H25V46h4z"/><path fill="#D9E1E3" d="M33 46h8v4h4v10H29V50h4z"/><path fill="#E8B85B" d="M35 50h4v4h4v4h-4v4h-4v-4h-4v-4h4z"/>
+<path fill="#D9E1E3" d="M21 42h8v5h-4v4h-4zM45 42h8v9h-4v-4h-4z"/><path fill="#9BAAB4" d="M17 48h4v16h-4zM53 48h4v16h-4z"/><path fill="#F1C9A5" d="M17 64h4v4h-4zM53 64h4v4h-4z"/><path fill="#596C7B" d="M25 68h8v11h-8zM41 68h8v11h-8z"/><path fill="#594238" d="M21 79h12v4H21zM41 79h12v4H41z"/>
+<!-- victory sword and sparkles -->
+<path fill="#DDE8EC" d="M63 4h4v37h-4zM59 8h4v4h-4z"/><path fill="#F3D27A" d="M57 39h16v4H57zM63 43h4v8h-4z"/><path fill="#594238" d="M63 51h4v5h-4z"/>
+<path fill="#527D91" d="M5 47h12v17l-6 6-6-6z"/><path fill="#D9E1E3" d="M9 51h4v12h-4zM7 55h8v4H7z"/>
+<path fill="#E8B85B" d="M10 8h4v4h-4zM6 12h4v4H6zM70 16h4v4h-4zM74 12h4v4h-4zM8 31h4v4H8zM72 29h4v4h-4z"/>
+</svg>

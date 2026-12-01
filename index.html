@@ -16,13 +16,13 @@ title: 首页
 </section>
 <section class="daily-corner" aria-label="桌面伙伴与每日清醒剂">
   <div class="pet-card">
-    <button class="pet-button" id="pet-button" type="button" aria-label="和桌面伙伴互动">
-      <img src="{{ '/assets/images/pixel-companion.svg' | relative_url }}" alt="" width="132" height="132">
+    <button class="pet-button" id="pet-button" type="button" aria-label="切换勇士姿势" data-poses="{{ '/assets/images/knight-idle.svg' | relative_url }}|{{ '/assets/images/knight-sword.svg' | relative_url }}|{{ '/assets/images/knight-shield.svg' | relative_url }}|{{ '/assets/images/knight-victory.svg' | relative_url }}">
+      <img id="companion-image" src="{{ '/assets/images/knight-idle.svg' | relative_url }}" alt="举着盾牌和长剑的像素屠龙勇士" width="132" height="132">
     </button>
     <div class="pet-copy">
       <p class="eyebrow">DESK COMPANION</p>
       <h2>今天也一起加油。</h2>
-      <p id="pet-message">喵。先喝口水，再继续。</p>
+      <p id="pet-message">勇士待命中。恶龙今天也别想偷懒。</p>
     </div>
   </div>
   <div class="quote-card">

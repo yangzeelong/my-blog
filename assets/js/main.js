@@ -42,4 +42,32 @@
   }
 
 
+  const petButton = document.getElementById('pet-button');
+  const petImage = document.getElementById('companion-image');
+  const petMessage = document.getElementById('pet-message');
+  if (petButton && petImage) {
+    const poses = (petButton.dataset.poses || '').split('|').filter(Boolean);
+    const messages = [
+      '勇士待命中。恶龙今天也别想偷懒。',
+      '剑已出鞘！今天也要有点进展。',
+      '举盾防御，先稳住，再出招。',
+      '恶龙已被击败！今天的任务完成一半。'
+    ];
+    let pose = 0;
+    const showPose = (next) => {
+      if (!poses.length) return;
+      pose = (next + poses.length) % poses.length;
+      petImage.src = poses[pose];
+      petImage.alt = ['待命中的像素勇士', '举剑的像素勇士', '举盾防御的像素勇士', '胜利庆祝的像素勇士'][pose] || '像素屠龙勇士';
+      if (petMessage) petMessage.textContent = messages[pose] || messages[0];
+      petButton.classList.remove('is-bouncing');
+      void petButton.offsetWidth;
+      petButton.classList.add('is-bouncing');
+    };
+    petButton.addEventListener('click', () => showPose(pose + 1));
+    if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      window.setInterval(() => showPose(pose + 1), 8000);
+    }
+  }
+
 })();
