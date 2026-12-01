@@ -3,7 +3,7 @@ layout: post
 title: "为什么 Windows 上“睡 10 微秒”其实睡 2 毫秒"
 date: 2026-11-21 20:00:00 +0800
 description: "一次线程池性能回退的排查记录：从 sleep_for、Windows 定时器粒度到自旋退避策略修复。"
-categories: [工程实践]
+categories: [engineering]
 tags: [C++, Windows, 性能优化, 线程池, 定时器]
 ---
 
@@ -55,7 +55,7 @@ p4 只有 p0 的 **68%**，但 CPU 占满 4 核。第一反应是“池的调度
 // ThreadPool::Loop(), idle 分支
 if (spins < 4096)        { ++spins; Pause(); }   // PAUSE，约 50–70 µs
 else if (spins < 8192)   { ++spins; std::this_thread::yield(); }
-else                     { std::this_thread::sleep_for(1ms); }
+else                     { ++spins; std::this_thread::sleep_for(1ms); }
 ```
 
 为什么是 8192 轮：整链 3 M msg/s、每消息过 3 条边 → 单边到达间隔约 0.33 µs；
