@@ -204,3 +204,161 @@ a:hover { color: var(--accent); }
 .article-content .highlight .nc, .article-content .highlight .nn { color: #9a653b; }
 .article-content .highlight .o, .article-content .highlight .ow { color: #77746d; }
 .article-content .highlight .err { color: #b42318; background: transparent; }
+
+
+/* Refined article code blocks: stable layout and complete Rouge token palette */
+.article-content pre,
+.article-content .highlight,
+.article-content div.highlighter-rouge {
+  max-width: 100%;
+  min-width: 0;
+}
+.article-content .highlight,
+.article-content div.highlighter-rouge {
+  margin: 22px 0 28px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--code);
+}
+.article-content .highlight pre,
+.article-content div.highlighter-rouge pre,
+.article-content pre {
+  display: block;
+  width: 100%;
+  margin: 0;
+  padding: 19px 21px;
+  overflow-x: auto;
+  overflow-y: hidden;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: var(--text);
+  font-family: 'DM Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 1.75;
+  letter-spacing: 0;
+  tab-size: 4;
+  white-space: pre;
+  word-break: normal;
+  overflow-wrap: normal;
+  -webkit-overflow-scrolling: touch;
+}
+.article-content pre code,
+.article-content .highlight pre code,
+.article-content div.highlighter-rouge pre code {
+  display: block;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  line-height: inherit;
+  white-space: inherit;
+}
+.article-content :not(pre) > code {
+  padding: 2px 6px;
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  background: var(--surface);
+  color: var(--accent);
+  font-family: 'DM Mono', 'SFMono-Regular', Consolas, monospace;
+  font-size: .88em;
+  white-space: break-spaces;
+}
+/* Rouge: comments, keywords, strings, numbers, names, types and operators */
+.article-content .highlight .c,
+.article-content .highlight .c1,
+.article-content .highlight .cm,
+.article-content .highlight .cp,
+.article-content .highlight .cs,
+.article-content .highlight .ch,
+.article-content .highlight .cd { color: #8b8175; font-style: italic; }
+.article-content .highlight .k,
+.article-content .highlight .kc,
+.article-content .highlight .kd,
+.article-content .highlight .kn,
+.article-content .highlight .kp,
+.article-content .highlight .kr { color: #8252a1; font-weight: 600; }
+.article-content .highlight .kt { color: #287b78; font-weight: 600; }
+.article-content .highlight .s,
+.article-content .highlight .s1,
+.article-content .highlight .s2,
+.article-content .highlight .sb,
+.article-content .highlight .sc,
+.article-content .highlight .sd,
+.article-content .highlight .se,
+.article-content .highlight .sh,
+.article-content .highlight .si,
+.article-content .highlight .sr,
+.article-content .highlight .ss { color: #63834e; }
+.article-content .highlight .m,
+.article-content .highlight .mb,
+.article-content .highlight .mf,
+.article-content .highlight .mh,
+.article-content .highlight .mi,
+.article-content .highlight .mo,
+.article-content .highlight .il { color: #ad6b35; }
+.article-content .highlight .na,
+.article-content .highlight .nb,
+.article-content .highlight .no,
+.article-content .highlight .nv,
+.article-content .highlight .vc,
+.article-content .highlight .vg,
+.article-content .highlight .vi { color: #356f9b; }
+.article-content .highlight .nf,
+.article-content .highlight .fm { color: #356f9b; font-weight: 600; }
+.article-content .highlight .nc,
+.article-content .highlight .nn { color: #9a653b; font-weight: 600; }
+.article-content .highlight .o,
+.article-content .highlight .ow,
+.article-content .highlight .p { color: var(--muted); }
+.article-content .highlight .err { color: #b42318; background: transparent; }
+.article-content .highlight .gd { color: #b42318; background: rgba(180, 35, 24, .08); }
+.article-content .highlight .gi { color: #287a45; background: rgba(40, 122, 69, .08); }
+:root[data-theme="dark"] .article-content .highlight .c,
+:root[data-theme="dark"] .article-content .highlight .c1,
+:root[data-theme="dark"] .article-content .highlight .cm,
+:root[data-theme="dark"] .article-content .highlight .cp,
+:root[data-theme="dark"] .article-content .highlight .cs { color: #aaa194; }
+:root[data-theme="dark"] .article-content .highlight .k,
+:root[data-theme="dark"] .article-content .highlight .kc,
+:root[data-theme="dark"] .article-content .highlight .kd,
+:root[data-theme="dark"] .article-content .highlight .kn,
+:root[data-theme="dark"] .article-content .highlight .kp,
+:root[data-theme="dark"] .article-content .highlight .kr { color: #c5a0e5; }
+:root[data-theme="dark"] .article-content .highlight .kt { color: #83c9c2; }
+:root[data-theme="dark"] .article-content .highlight .s,
+:root[data-theme="dark"] .article-content .highlight .s1,
+:root[data-theme="dark"] .article-content .highlight .s2,
+:root[data-theme="dark"] .article-content .highlight .sb,
+:root[data-theme="dark"] .article-content .highlight .sc,
+:root[data-theme="dark"] .article-content .highlight .sd,
+:root[data-theme="dark"] .article-content .highlight .se,
+:root[data-theme="dark"] .article-content .highlight .sh,
+:root[data-theme="dark"] .article-content .highlight .si,
+:root[data-theme="dark"] .article-content .highlight .sr,
+:root[data-theme="dark"] .article-content .highlight .ss { color: #a8c98c; }
+:root[data-theme="dark"] .article-content .highlight .m,
+:root[data-theme="dark"] .article-content .highlight .mb,
+:root[data-theme="dark"] .article-content .highlight .mf,
+:root[data-theme="dark"] .article-content .highlight .mh,
+:root[data-theme="dark"] .article-content .highlight .mi,
+:root[data-theme="dark"] .article-content .highlight .mo,
+:root[data-theme="dark"] .article-content .highlight .il { color: #e0ad79; }
+:root[data-theme="dark"] .article-content .highlight .na,
+:root[data-theme="dark"] .article-content .highlight .nb,
+:root[data-theme="dark"] .article-content .highlight .no,
+:root[data-theme="dark"] .article-content .highlight .nv,
+:root[data-theme="dark"] .article-content .highlight .vc,
+:root[data-theme="dark"] .article-content .highlight .vg,
+:root[data-theme="dark"] .article-content .highlight .vi,
+:root[data-theme="dark"] .article-content .highlight .nf,
+:root[data-theme="dark"] .article-content .highlight .fm { color: #8fc1e8; }
+@media (max-width: 700px) {
+  .article-content .highlight pre,
+  .article-content div.highlighter-rouge pre,
+  .article-content pre { padding: 15px 16px; font-size: 12px; }
+}
