@@ -97,3 +97,27 @@ a:hover { color: var(--accent); }
   .not-found-art { justify-self: center; max-width: 190px; }
 }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; } }
+
+/* Daily companion and quote corner */
+.daily-corner { display: grid; grid-template-columns: .9fr 1.1fr; gap: 18px; padding: 28px 0 8px; }
+.pet-card, .quote-card { min-width: 0; display: flex; align-items: center; border: 1px solid var(--line); border-radius: 13px; background: var(--paper); box-shadow: var(--shadow); }
+.pet-card { gap: 12px; padding: 14px 17px 12px 8px; }
+.pet-button { flex: 0 0 132px; position: relative; display: grid; place-items: center; border: 0; padding: 0; background: transparent; cursor: pointer; }
+.pet-button img { display: block; width: 126px; height: auto; image-rendering: pixelated; transition: transform .2s ease; }
+.pet-button:hover img { transform: translateY(-4px); }
+.pet-hint { position: absolute; bottom: 0; left: 50%; transform: translateX(-50%); color: var(--muted); font-size: 10px; white-space: nowrap; opacity: 0; transition: opacity .2s; }
+.pet-button:hover .pet-hint, .pet-button:focus-visible .pet-hint { opacity: 1; }
+.pet-button.pet-patted img { animation: pet-bounce .42s ease; }
+@keyframes pet-bounce { 0%,100% { transform: translateY(0) } 35% { transform: translateY(-10px) rotate(-4deg) } 70% { transform: translateY(1px) rotate(3deg) } }
+.pet-copy { min-width: 0; }
+.pet-copy .eyebrow, .quote-card .eyebrow { margin-bottom: 5px; font-size: 9px; letter-spacing: 1.2px; }
+.pet-copy h2 { margin: 0 0 3px; font-size: 15px; font-weight: 600; }
+.pet-copy > p:last-child { margin: 0; color: var(--muted); font-size: 12px; }
+.quote-card { display: block; padding: 17px 20px 13px; }
+.quote-card blockquote { margin: 7px 0 4px; font-size: 16px; font-weight: 600; line-height: 1.65; }
+.quote-translation { margin: 0; color: var(--muted); font-size: 11px; line-height: 1.6; }
+.quote-bottom { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-top: 11px; padding-top: 8px; border-top: 1px solid var(--line); color: var(--muted); font: 10px 'DM Mono', monospace; }
+.quote-next { border: 0; padding: 3px 0 3px 8px; background: transparent; color: var(--accent); font: inherit; cursor: pointer; }
+.quote-next:hover { color: var(--accent-hover); }
+@media (max-width: 700px) { .daily-corner { grid-template-columns: 1fr; gap: 12px; padding-top: 20px; } .pet-card { min-height: 132px; } .quote-card { padding: 16px; } }
+@media (prefers-reduced-motion: reduce) { .pet-button.pet-patted img { animation: none; } }
