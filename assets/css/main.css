@@ -33,7 +33,7 @@ a:hover { color: var(--accent); }
 .hero h1 span { color: var(--accent); }
 .hero-copy { max-width: 420px; margin: 22px 0 27px; color: var(--muted); font-size: 14px; }
 .hero-art { min-width: 0; position: relative; }
-.hero-art img { display: block; width: 100%; height: auto; border-radius: 14px; filter: drop-shadow(0 14px 18px rgba(90, 61, 39, .09)); image-rendering: pixelated; }
+.hero-art img { display: block; width: 100%; height: auto; border-radius: 14px; filter: drop-shadow(0 14px 18px rgba(90, 61, 39, .09)); image-rendering: auto; }
 .art-caption { display: block; margin-top: 10px; color: var(--muted); text-align: right; font: 9px 'DM Mono', monospace; letter-spacing: 1.5px; }
 .text-link { display: inline-flex; align-items: center; gap: 8px; color: var(--accent); font-size: 13px; font-weight: 600; }
 .text-link::after { content: '→'; transition: transform .18s ease; }
