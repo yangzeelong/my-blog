@@ -14,9 +14,18 @@ title: 首页
     <span class="art-caption">A LITTLE SPACE TO THINK & BUILD</span>
   </div>
 </section>
-<section class="daily-corner daily-quote-only" aria-label="每日清醒剂">
+<section class="daily-corner" aria-label="桌面伙伴与每日清醒剂">
+  <div class="pet-card">
+    <button class="pet-button" id="pet-button" type="button" aria-label="和桌面伙伴互动">
+      <img src="{{ '/assets/images/pixel-companion.svg' | relative_url }}" alt="" width="132" height="132">
+    </button>
+    <div class="pet-copy">
+      <p class="eyebrow">DESK COMPANION</p>
+      <h2>今天也一起加油。</h2>
+      <p id="pet-message">喵。先喝口水，再继续。</p>
+    </div>
+  </div>
   <div class="quote-card">
-    <img class="quote-illustration" src="{{ '/assets/images/daily-cup.svg' | relative_url }}" alt="" width="88" height="88" aria-hidden="true">
     <div class="quote-content">
       <div class="quote-heading"><p class="eyebrow">A DAILY REALITY CHECK</p><span class="quote-heading-cn">每日清醒剂</span></div>
       <blockquote id="daily-quote">不必急着证明自己，先把眼前的事做好。</blockquote>
