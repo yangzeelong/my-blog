@@ -37,6 +37,7 @@ content:
         type: select
         required: true
         options:
+          multiple: true
           values:
             - { value: llm, label: 大语言模型 }
             - { value: engineering, label: 工程实践 }
