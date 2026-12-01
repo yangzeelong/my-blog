@@ -144,3 +144,16 @@ a:hover { color: var(--accent); }
 }
 
 
+
+/* Daily reality check */
+.daily-reality{margin:30px 0 8px;padding:23px 28px 17px;border:1px solid var(--line);border-radius:14px;background:var(--paper);box-shadow:var(--shadow)}
+.daily-reality-heading{display:flex;justify-content:space-between;align-items:center;gap:16px}
+.daily-reality-heading .eyebrow{margin:0 0 5px}
+.daily-reality-heading h2{margin:0;font-size:19px;font-weight:600}
+.quote-refresh{border:1px solid var(--line);border-radius:8px;padding:7px 12px;background:var(--surface);color:var(--accent);font:inherit;font-size:12px;cursor:pointer}
+.quote-refresh:hover{border-color:var(--accent)}
+.daily-reality blockquote{margin:18px 0 5px;padding:0;border:0;background:none;color:var(--text);font-size:20px;font-weight:600;line-height:1.65}
+.daily-reality>p{margin:0;color:var(--muted);font:italic 14px/1.7 Georgia,serif}
+.daily-reality-footer{display:flex;justify-content:space-between;gap:12px;margin-top:15px;padding-top:10px;border-top:1px solid var(--line);color:var(--muted);font-size:10px}
+.daily-reality-footer span{font:9px 'DM Mono',monospace;letter-spacing:1px}
+@media(max-width:700px){.daily-reality{padding:18px 16px}.daily-reality blockquote{font-size:17px}.daily-reality-footer span{font-size:8px}}
