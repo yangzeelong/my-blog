@@ -11,7 +11,7 @@ POSTS_DIR   = "_posts"
 TOPICS_FILE = "_data/topics.yml"
 
 FILENAME_RE = /\A(\d{4}-\d{2}-\d{2})-[a-z0-9]+(?:-[a-z0-9]+)*\.md\z/
-DATE_RE     = /\A(\d{4}-\d{2}-\d{2}) \d{2}:\d{2}:\d{2} [+-]\d{4}\z/
+DATE_RE     = /\A(\d{4}-\d{2}-\d{2}) \d{2}:\d{2}:\d{2} \+0800\z/
 REQUIRED    = %w[layout title date].freeze
 
 def report(message, file = nil)
