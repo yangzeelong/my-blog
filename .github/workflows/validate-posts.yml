@@ -1,0 +1,31 @@
+name: Validate posts
+
+on:
+  pull_request:
+    paths:
+      - "_posts/**"
+      - "_data/topics.yml"
+      - "tools/validate-posts.rb"
+      - ".github/workflows/validate-posts.yml"
+  push:
+    branches: ["main"]
+    paths:
+      - "_posts/**"
+      - "_data/topics.yml"
+      - "tools/validate-posts.rb"
+      - ".github/workflows/validate-posts.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: "3.3"
+      - name: Validate post front matter
+        run: ruby tools/validate-posts.rb
